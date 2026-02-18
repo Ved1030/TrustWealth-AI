@@ -1,0 +1,36 @@
+# config/model_config.yaml
+
+models:
+
+  recommendation:
+    path: models/recommendation_model.pkl
+    scaler_path: models/scaler.pkl
+    version: v1
+    threshold: 0.6
+
+  sentiment:
+    path: models/sentiment_model.pkl
+    version: v1
+
+  crash:
+    path: models/crash_model.pkl
+    version: v1
+    alert_threshold: 0.7
+
+training:
+
+  lookback_days: 252
+
+  features:
+    - returns
+    - volatility
+    - moving_average_50
+    - moving_average_200
+    - momentum
+
+  target: future_return
+
+validation:
+
+  test_size: 0.2
+  random_state: 42

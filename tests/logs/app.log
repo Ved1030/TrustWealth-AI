@@ -1,0 +1,1524 @@
+2026-02-14 01:37:45,433 | INFO | test_logger | Logger working correctly
+2026-02-14 01:37:45,434 | WARNING | test_logger | This is warning
+2026-02-14 01:37:45,435 | ERROR | test_logger | This is error
+2026-02-14 01:56:58,565 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 01:57:00,720 | INFO | StockFetcher | Fetched 252 rows for AAPL
+2026-02-14 02:02:31,811 | INFO | NewsFetcher | Fetching news for query: AAPL
+2026-02-14 02:02:32,475 | INFO | NewsFetcher | Fetched 5 news articles
+2026-02-14 02:03:52,529 | INFO | NewsFetcher | Fetching news for query: AAPL
+2026-02-14 02:03:53,148 | INFO | NewsFetcher | Fetched 5 news articles
+2026-02-14 02:06:38,810 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 02:06:39,766 | INFO | StockFetcher | Fetched 252 rows for AAPL
+2026-02-14 02:06:39,767 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 252
+2026-02-14 02:06:39,768 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 02:06:39,769 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 02:06:39,772 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 252
+2026-02-14 02:09:26,585 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 02:09:27,970 | INFO | StockFetcher | Fetched 252 rows for AAPL
+2026-02-14 02:09:27,970 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 252
+2026-02-14 02:09:27,973 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 02:09:27,976 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 02:09:27,980 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 252
+2026-02-14 02:09:27,980 | INFO | DataValidator | Starting data validation
+2026-02-14 02:09:27,981 | INFO | DataValidator | Missing values: 0
+2026-02-14 02:09:27,983 | INFO | DataValidator | Duplicate rows: 0
+2026-02-14 02:09:27,984 | INFO | DataValidator | Invalid price values: 0
+2026-02-14 02:09:27,986 | INFO | DataValidator | Detected anomalies: 4
+2026-02-14 02:09:27,987 | INFO | DataValidator | Validation complete. Quality score: 94.00
+2026-02-14 02:12:36,529 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 02:12:37,462 | INFO | StockFetcher | Fetched 252 rows for AAPL
+2026-02-14 02:12:37,462 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 252
+2026-02-14 02:12:37,463 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 02:12:37,465 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 02:12:37,466 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 252
+2026-02-14 02:12:37,466 | INFO | NewsFetcher | Fetching news for query: AAPL
+2026-02-14 02:12:38,257 | INFO | NewsFetcher | Fetched 5 news articles
+2026-02-14 02:12:38,260 | INFO | DataValidator | Starting data validation
+2026-02-14 02:12:38,261 | INFO | DataValidator | Missing values: 0
+2026-02-14 02:12:38,262 | INFO | DataValidator | Duplicate rows: 0
+2026-02-14 02:12:38,263 | INFO | DataValidator | Invalid price values: 0
+2026-02-14 02:12:38,266 | INFO | DataValidator | Detected anomalies: 4
+2026-02-14 02:12:38,266 | INFO | DataValidator | Validation complete. Quality score: 94.00
+2026-02-14 02:12:38,267 | INFO | DataFusion | Starting data fusion process
+2026-02-14 02:12:38,268 | INFO | DataFusion | Added quality score: 94.0
+2026-02-14 02:12:38,269 | INFO | DataFusion | Added news summary: {'news_count': 5, 'latest_news_date': '2026-02-12T17:32:00Z'}
+2026-02-14 02:12:38,269 | INFO | DataFusion | Data fusion complete. Rows: 252
+2026-02-14 02:16:38,224 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 02:16:39,419 | INFO | StockFetcher | Fetched 252 rows for AAPL
+2026-02-14 02:16:39,419 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 252
+2026-02-14 02:16:39,420 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 02:16:39,422 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 02:16:39,423 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 252
+2026-02-14 02:16:39,423 | INFO | FeatureEngineer | Starting feature engineering. Rows: 252
+2026-02-14 02:16:39,436 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 02:16:39,436 | INFO | FeatureEngineer | Feature engineering complete. Rows: 53
+2026-02-14 02:35:51,294 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 02:35:53,550 | INFO | StockFetcher | Fetched 251 rows for AAPL
+2026-02-14 02:35:53,550 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 251
+2026-02-14 02:35:53,551 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 02:35:53,553 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 02:35:53,555 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 251
+2026-02-14 02:35:53,558 | INFO | FeatureEngineer | Starting feature engineering. Rows: 251
+2026-02-14 02:35:53,566 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 02:35:53,567 | INFO | FeatureEngineer | Feature engineering complete. Rows: 52
+2026-02-14 02:35:53,567 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 02:35:53,594 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.40
+2026-02-14 02:48:34,638 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 02:48:34,639 | INFO | NewsFetcher | Fetching news for query: RELIANCE.NS
+2026-02-14 02:48:35,409 | INFO | NewsFetcher | Fetched 0 news articles
+2026-02-14 02:54:01,372 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 02:54:01,373 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 02:54:01,373 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 02:54:02,159 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 02:54:02,189 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.409) based on 9 articles
+2026-02-14 03:03:56,429 | ERROR | StockFetcher | Error fetching stock data: Invalid stock symbol format
+2026-02-14 03:12:42,933 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:12:43,759 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:12:43,760 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:12:43,763 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:12:43,766 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:12:43,769 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:12:43,770 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:12:43,777 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:12:43,778 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:12:43,778 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:12:43,781 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:16:47,880 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:16:48,927 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:16:48,928 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:16:48,929 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:16:48,931 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:16:48,933 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:16:48,934 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:16:48,939 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:16:48,939 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:16:48,940 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 03:16:48,940 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:16:48,968 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:16:48,969 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 03:16:48,969 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 03:16:48,969 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 03:16:49,809 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 03:16:49,815 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (0.018) based on 9 articles
+2026-02-14 03:16:49,815 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:16:49,817 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:16:49,817 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 03:23:48,403 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:23:49,282 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:23:49,282 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:23:49,284 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:23:49,286 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:23:49,288 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:23:49,289 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:23:49,296 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:23:49,296 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:23:49,297 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:23:49,299 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:23:49,299 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 03:23:49,299 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 03:23:49,300 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 03:23:50,012 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 03:23:50,019 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (0.016) based on 10 articles
+2026-02-14 03:23:50,019 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:23:50,021 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:23:50,021 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 03:23:50,021 | INFO | ConfidenceEngine | Confidence calculated: 0.53
+2026-02-14 03:27:54,459 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:27:55,504 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:27:55,505 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:27:55,507 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:27:55,511 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:27:55,514 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:27:55,514 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:27:55,520 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:27:55,522 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:27:55,522 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:27:55,525 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:27:55,526 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 03:27:55,526 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 03:27:55,527 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 03:27:56,280 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 03:27:56,287 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (0.016) based on 10 articles
+2026-02-14 03:27:56,288 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:27:56,289 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:27:56,290 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 03:27:56,290 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 03:27:56,291 | INFO | ConfidenceEngine | Confidence calculated: 0.53
+2026-02-14 03:27:56,291 | INFO | TrustScoreEngine | Trust Score calculated: 52 (MODERATE)
+2026-02-14 03:38:05,614 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 03:38:05,614 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:38:06,179 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:38:06,179 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 03:38:06,180 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:38:06,181 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:38:06,183 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:38:06,186 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:38:06,186 | INFO | CrashPredictorTest | Generating features
+2026-02-14 03:38:06,186 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:38:06,193 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:38:06,193 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:38:06,193 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 03:38:06,194 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:38:06,195 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:38:06,196 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 03:38:06,196 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:38:06,198 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:38:06,198 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 03:40:01,110 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 03:40:01,111 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:40:01,717 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:40:01,718 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 03:40:01,718 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:40:01,720 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:40:01,722 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:40:01,724 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:40:01,724 | INFO | CrashPredictorTest | Generating features
+2026-02-14 03:40:01,725 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:40:01,730 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:40:01,730 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:40:01,730 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 03:40:01,731 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:40:01,732 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:40:01,733 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 03:40:01,733 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:40:01,734 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:40:01,734 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 03:40:01,737 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:40:01,738 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:40:01,738 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:40:01,740 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:41:27,559 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 03:41:27,559 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:41:29,379 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:41:29,380 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 03:41:29,380 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:41:29,381 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:41:29,382 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:41:29,384 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:41:29,384 | INFO | CrashPredictorTest | Generating features
+2026-02-14 03:41:29,384 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:41:29,388 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:41:29,388 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:41:29,388 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 03:41:29,389 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:41:29,390 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:41:29,390 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 03:41:29,390 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:41:29,391 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:41:29,391 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 03:41:29,392 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:41:29,393 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:41:29,393 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:41:29,394 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:42:30,796 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 03:42:30,797 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 03:42:32,536 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 03:42:32,537 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 03:42:32,537 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 03:42:32,538 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 03:42:32,540 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 03:42:32,541 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 03:42:32,541 | INFO | CrashPredictorTest | Generating features
+2026-02-14 03:42:32,541 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 03:42:32,545 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 03:42:32,545 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 03:42:32,546 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 03:42:32,546 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:42:32,547 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:42:32,548 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 03:42:32,548 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:42:32,549 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 03:42:32,549 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 03:42:32,550 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 03:42:32,551 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 03:42:32,551 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 03:42:32,552 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:01:37,377 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:01:38,011 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:01:38,012 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:01:38,013 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:01:38,015 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:01:38,017 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:01:38,017 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:01:38,022 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:01:38,022 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:01:38,022 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-14 04:01:38,024 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:01:38,025 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:01:38,025 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:01:38,026 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:01:38,027 | INFO | HealthScoreEngine | Health Score calculated: 81 (EXCELLENT)
+2026-02-14 04:05:17,077 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:05:18,007 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:05:18,007 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:05:18,008 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:05:18,010 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:05:18,012 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:05:18,012 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:05:18,017 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:05:18,017 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:05:18,017 | INFO | StressTestingEngine | Running stress test
+2026-02-14 04:05:18,018 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:05:18,019 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:05:18,020 | INFO | StressTestingEngine | Stress test completed
+2026-02-14 04:13:38,697 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:13:40,906 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:13:40,906 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:13:40,907 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:13:40,908 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:13:40,910 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:13:40,910 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:13:40,918 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:13:40,918 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:13:40,918 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 04:13:40,919 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:13:40,920 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:13:40,921 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:13:40,921 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:13:40,921 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:13:41,508 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:13:41,512 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:13:41,513 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:13:41,514 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:13:41,514 | ERROR | ExplainabilityEngine | Explainability failed: RecommendationEngine.generate_recommendation() takes 3 positional arguments but 4 were given
+2026-02-14 04:16:21,288 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:16:22,145 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:16:22,146 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:16:22,147 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:16:22,148 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:16:22,150 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:16:22,150 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:16:22,158 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:16:22,159 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:16:22,159 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 04:16:22,159 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:16:22,161 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:16:22,161 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:16:22,161 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:16:22,162 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:16:22,798 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:16:22,802 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:16:22,802 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:16:22,803 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:16:22,804 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:16:22,804 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:16:22,805 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:16:22,806 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:16:22,806 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:16:22,806 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:16:23,342 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:16:23,345 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:16:23,346 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:16:23,347 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:16:23,347 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:16:23,347 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 04:16:23,348 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 04:16:23,348 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-14 04:16:23,348 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-14 04:16:23,348 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-14 04:21:07,609 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:21:08,369 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:21:08,370 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:21:08,371 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:21:08,373 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:21:08,375 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:21:08,375 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:21:08,379 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:21:08,380 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:21:08,380 | INFO | PortfolioDoctor | Running portfolio diagnosis for RELIANCE.NS
+2026-02-14 04:21:08,380 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-14 04:21:08,381 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:21:08,382 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:21:08,383 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:21:08,384 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:21:08,384 | INFO | HealthScoreEngine | Health Score calculated: 81 (EXCELLENT)
+2026-02-14 04:21:08,385 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:21:08,386 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:21:08,386 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:21:08,387 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:21:08,387 | INFO | StressTestingEngine | Running stress test
+2026-02-14 04:21:08,388 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:21:08,389 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:21:08,389 | INFO | StressTestingEngine | Stress test completed
+2026-02-14 04:21:08,389 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 04:21:08,389 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:21:08,390 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:21:08,390 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:21:08,390 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:21:08,391 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:21:09,184 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:21:09,188 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:21:09,189 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:21:09,190 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:21:09,190 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:21:09,190 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:21:09,191 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:21:09,191 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:21:09,192 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:21:09,192 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:21:10,094 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:21:10,098 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:21:10,098 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:21:10,099 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:21:10,099 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:21:10,099 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 04:21:10,100 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 04:21:10,100 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-14 04:21:10,100 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-14 04:21:10,100 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-14 04:21:10,101 | INFO | PortfolioDoctor | Portfolio diagnosis completed for RELIANCE.NS
+2026-02-14 04:24:47,250 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:24:49,045 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:24:49,046 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:24:49,048 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:24:49,050 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:24:49,052 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:24:49,052 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:24:49,057 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:24:49,057 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:24:49,057 | INFO | BacktestingEngine | Running backtest for RELIANCE.NS
+2026-02-14 04:24:49,058 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:49,059 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:49,060 | INFO | RiskEngine | Risk analysis complete. Risk score: 20.96
+2026-02-14 04:24:49,060 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:49,061 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:49,061 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:49,687 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:49,693 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:49,693 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:49,695 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.51)
+2026-02-14 04:24:49,695 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:49,695 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:49,696 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:49,697 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.29
+2026-02-14 04:24:49,697 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:49,698 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:49,698 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:50,328 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:50,334 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:50,334 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:50,335 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.65)
+2026-02-14 04:24:50,336 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:50,337 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:50,337 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:50,339 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.43
+2026-02-14 04:24:50,339 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:50,340 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:50,340 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:50,973 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:50,978 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:50,979 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:50,980 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.72)
+2026-02-14 04:24:50,981 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:50,981 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:50,982 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:50,983 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.34
+2026-02-14 04:24:50,984 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:50,984 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:50,984 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:51,634 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:51,639 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:51,640 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:51,641 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.71)
+2026-02-14 04:24:51,641 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:51,642 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:51,642 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:51,644 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.24
+2026-02-14 04:24:51,644 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:51,644 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:51,645 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:52,295 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:52,300 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:52,301 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:52,302 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.71)
+2026-02-14 04:24:52,302 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:52,303 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:52,303 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:52,304 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.65
+2026-02-14 04:24:52,305 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:52,305 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:52,305 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:52,949 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:52,954 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:52,955 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:52,956 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:52,956 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:52,957 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:52,957 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:52,959 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.90
+2026-02-14 04:24:52,959 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:52,959 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:52,959 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:53,604 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:53,609 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:53,609 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:53,611 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.76)
+2026-02-14 04:24:53,611 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:53,611 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:53,612 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:53,613 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.83
+2026-02-14 04:24:53,614 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:53,614 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:53,614 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:54,246 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:54,251 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:54,252 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:54,253 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-14 04:24:54,253 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:54,254 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:54,254 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:54,256 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.73
+2026-02-14 04:24:54,256 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:54,256 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:54,257 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:54,880 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:54,885 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:54,885 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:54,886 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-14 04:24:54,887 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:54,887 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:54,888 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:54,889 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.64
+2026-02-14 04:24:54,889 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:54,890 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:54,890 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:55,493 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:55,498 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:55,498 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:55,500 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-14 04:24:55,500 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:55,500 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:55,501 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:55,502 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.54
+2026-02-14 04:24:55,502 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:55,503 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:55,503 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:56,104 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:56,108 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:56,109 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:56,110 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-14 04:24:56,110 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:56,111 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:56,111 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:56,112 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.56
+2026-02-14 04:24:56,112 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:56,113 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:56,113 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:56,741 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:56,746 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:56,747 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:56,748 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-14 04:24:56,749 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:56,749 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:56,749 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:56,751 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.55
+2026-02-14 04:24:56,751 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:56,751 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:56,752 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:57,337 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:57,342 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:57,342 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:57,344 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:57,344 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:57,344 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:57,345 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:57,346 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.52
+2026-02-14 04:24:57,346 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:57,346 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:57,347 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:57,965 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:57,971 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:57,971 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:57,972 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:57,973 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:57,973 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:57,973 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:57,975 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.49
+2026-02-14 04:24:57,975 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:57,975 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:57,975 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:58,576 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:58,581 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:58,582 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:58,583 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:58,583 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:58,583 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:58,583 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:58,585 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.47
+2026-02-14 04:24:58,585 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:58,585 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:58,585 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:59,183 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:59,188 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:59,188 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:59,190 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:59,190 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:59,191 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:59,191 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:59,192 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.43
+2026-02-14 04:24:59,193 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:59,193 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:59,193 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:24:59,803 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:24:59,808 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:24:59,809 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:24:59,810 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:24:59,810 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:24:59,811 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:24:59,811 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:24:59,812 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.41
+2026-02-14 04:24:59,813 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:24:59,813 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:24:59,813 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:25:00,455 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:25:00,460 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:25:00,460 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:25:00,462 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:25:00,462 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:25:00,463 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:25:00,463 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:25:00,464 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:25:00,465 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:25:00,465 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:25:00,466 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:25:01,115 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:25:01,121 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.160) based on 10 articles
+2026-02-14 04:25:01,121 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:25:01,123 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:25:01,123 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:25:01,123 | INFO | BacktestingEngine | Backtest completed for RELIANCE.NS
+2026-02-14 04:34:10,535 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:34:12,467 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:34:12,467 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:34:12,469 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:34:12,471 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:34:12,474 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:34:12,474 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:34:12,480 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:34:12,481 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:34:12,481 | INFO | GoalEngine | Analyzing goal for RELIANCE.NS
+2026-02-14 04:34:12,482 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:34:12,482 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:12,483 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:12,484 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:34:12,484 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:34:12,484 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:34:13,248 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:34:13,254 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (-0.018) based on 10 articles
+2026-02-14 04:34:13,255 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:34:13,256 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:34:13,256 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:34:13,257 | INFO | PortfolioDoctor | Running portfolio diagnosis for RELIANCE.NS
+2026-02-14 04:34:13,257 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-14 04:34:13,258 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:13,260 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:13,260 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:34:13,262 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:34:13,262 | INFO | HealthScoreEngine | Health Score calculated: 81 (EXCELLENT)
+2026-02-14 04:34:13,263 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:13,264 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:13,265 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:34:13,266 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:34:13,266 | INFO | StressTestingEngine | Running stress test
+2026-02-14 04:34:13,267 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:13,268 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:13,268 | INFO | StressTestingEngine | Stress test completed
+2026-02-14 04:34:13,269 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 04:34:13,269 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:13,270 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:13,270 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:34:13,271 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:34:13,271 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:34:13,972 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:34:13,978 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (-0.018) based on 10 articles
+2026-02-14 04:34:13,978 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:34:13,980 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:34:13,980 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 04:34:13,980 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 04:34:13,982 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 04:34:13,982 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 04:34:13,982 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 04:34:13,983 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 04:34:14,621 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 04:34:14,626 | INFO | SentimentEngine | Sentiment analysis complete: NEUTRAL (-0.018) based on 10 articles
+2026-02-14 04:34:14,627 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 04:34:14,628 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 04:34:14,628 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 04:34:14,629 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 04:34:14,629 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 04:34:14,629 | INFO | ConfidenceEngine | Confidence calculated: 0.53
+2026-02-14 04:34:14,629 | INFO | TrustScoreEngine | Trust Score calculated: 52 (MODERATE)
+2026-02-14 04:34:14,629 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-14 04:34:14,630 | INFO | PortfolioDoctor | Portfolio diagnosis completed for RELIANCE.NS
+2026-02-14 04:34:14,630 | INFO | GoalEngine | Goal analysis completed for RELIANCE.NS
+2026-02-14 04:36:15,306 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:36:16,173 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:36:16,173 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:36:16,175 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:36:16,177 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:36:16,179 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:36:16,179 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:36:16,184 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:36:16,185 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:36:16,185 | INFO | AnomalyDetector | Running anomaly detection
+2026-02-14 04:36:16,186 | INFO | AnomalyDetector | Anomaly detection completed
+2026-02-14 04:38:30,360 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 04:38:31,620 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 04:38:31,621 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 04:38:31,622 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 04:38:31,624 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 04:38:31,626 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 04:38:31,626 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 04:38:31,630 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 04:38:31,631 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 04:38:31,631 | INFO | AnomalyDetector | Running anomaly detection
+2026-02-14 04:38:31,632 | INFO | AnomalyDetector | Anomaly detection completed
+2026-02-14 13:58:53,562 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-14 13:58:54,888 | INFO | StockFetcher | Fetched 251 rows for AAPL
+2026-02-14 13:58:54,889 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 251
+2026-02-14 13:58:54,896 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 13:58:54,901 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 13:58:54,903 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 251
+2026-02-14 13:58:54,903 | INFO | FeatureEngineer | Starting feature engineering. Rows: 251
+2026-02-14 13:58:54,913 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 13:58:54,914 | INFO | FeatureEngineer | Feature engineering complete. Rows: 52
+2026-02-14 13:58:54,914 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 13:58:54,920 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.40
+2026-02-14 14:03:05,199 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:03:05,200 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:03:05,200 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:03:06,074 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 14:03:06,080 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.061) based on 10 articles
+2026-02-14 14:04:19,468 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:04:20,660 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:04:20,660 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:04:20,662 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:04:20,663 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:04:20,664 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:04:20,664 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:04:20,674 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:04:20,674 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:04:20,677 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:04:20,678 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:05:43,161 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:05:44,101 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:05:44,101 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:05:44,103 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:05:44,104 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:05:44,106 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:05:44,106 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:05:44,109 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:05:44,110 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:05:44,110 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 14:05:44,110 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:05:44,111 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:05:44,112 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:05:44,112 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:05:44,112 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:05:44,811 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 14:05:44,816 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.061) based on 10 articles
+2026-02-14 14:05:44,816 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:05:44,817 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:05:44,818 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 14:06:55,841 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:06:56,891 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:06:56,891 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:06:56,893 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:06:56,894 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:06:56,896 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:06:56,896 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:06:56,901 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:06:56,901 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:06:56,902 | INFO | StressTestingEngine | Running stress test
+2026-02-14 14:06:56,902 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:06:56,903 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:06:56,904 | INFO | StressTestingEngine | Stress test completed
+2026-02-14 14:08:14,269 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:08:15,233 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:08:15,233 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:08:15,234 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:08:15,235 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:08:15,237 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:08:15,237 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:08:15,241 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:08:15,241 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:08:15,241 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:08:15,242 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:08:15,243 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:08:15,243 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:08:15,243 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:08:15,939 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:08:15,949 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:08:15,952 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:08:15,955 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:08:15,956 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 14:08:15,956 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 14:08:15,957 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-14 14:08:15,974 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-14 14:09:18,090 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:09:19,227 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:09:19,227 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:09:19,229 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:09:19,230 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:09:19,231 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:09:19,232 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:09:19,235 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:09:19,236 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:09:19,236 | INFO | GoalEngine | Analyzing goal for RELIANCE.NS
+2026-02-14 14:09:19,236 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 14:09:19,236 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:19,237 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:19,238 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:09:19,238 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:09:19,238 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:09:19,924 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:09:19,930 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:09:19,931 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:09:19,932 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:09:19,933 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 14:09:19,933 | INFO | PortfolioDoctor | Running portfolio diagnosis for RELIANCE.NS
+2026-02-14 14:09:19,933 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-14 14:09:19,934 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:19,936 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:19,936 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:09:19,937 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:09:19,937 | INFO | HealthScoreEngine | Health Score calculated: 81 (EXCELLENT)
+2026-02-14 14:09:19,938 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:19,939 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:19,939 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:09:19,940 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:09:19,941 | INFO | StressTestingEngine | Running stress test
+2026-02-14 14:09:19,942 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:19,943 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:19,944 | INFO | StressTestingEngine | Stress test completed
+2026-02-14 14:09:19,944 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 14:09:19,944 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:19,945 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:19,945 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:09:19,945 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:09:19,945 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:09:20,641 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:09:20,644 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:09:20,645 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:09:20,646 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:09:20,646 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 14:09:20,646 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:09:20,647 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:09:20,647 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:09:20,647 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:09:20,649 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:09:21,256 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:09:21,260 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:09:21,260 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:09:21,261 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:09:21,261 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 14:09:21,262 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 14:09:21,262 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 14:09:21,262 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-14 14:09:21,262 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-14 14:09:21,262 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-14 14:09:21,262 | INFO | PortfolioDoctor | Portfolio diagnosis completed for RELIANCE.NS
+2026-02-14 14:09:21,263 | INFO | GoalEngine | Goal analysis completed for RELIANCE.NS
+2026-02-14 14:10:34,855 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 14:10:34,857 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:10:35,688 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:10:35,688 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 14:10:35,689 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:10:35,690 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:10:35,692 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:10:35,694 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:10:35,694 | INFO | CrashPredictorTest | Generating features
+2026-02-14 14:10:35,694 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:10:35,698 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:10:35,699 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:10:35,699 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 14:10:35,699 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:10:35,701 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:10:35,702 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 14:10:35,702 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:10:35,704 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:10:35,704 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 14:10:35,705 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:10:35,707 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:10:35,707 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:10:35,708 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:11:27,907 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 14:11:29,931 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 14:11:29,931 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 14:11:29,933 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 14:11:29,935 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 14:11:29,937 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 14:11:29,940 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 14:11:29,953 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 14:11:29,953 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 14:11:29,954 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-14 14:11:29,954 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:11:29,955 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:11:29,955 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:11:29,956 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:11:29,956 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:11:30,686 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:11:30,691 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:11:30,691 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:11:30,693 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:11:30,693 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 14:11:30,693 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 14:11:30,694 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 14:11:30,695 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 14:11:30,695 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 14:11:30,695 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 14:11:31,303 | INFO | NewsFetcher | Fetched 9 news articles
+2026-02-14 14:11:31,311 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.156) based on 9 articles
+2026-02-14 14:11:31,311 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 14:11:31,313 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 14:11:31,315 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: HOLD (confidence: 0.33)
+2026-02-14 14:11:31,315 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-14 14:11:31,316 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-14 14:11:31,317 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-14 14:11:31,319 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-14 14:11:31,319 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-14 14:22:42,761 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\tests\models
+2026-02-14 14:22:42,762 | INFO | ModelRepository | Loading ML models...
+2026-02-14 14:22:42,762 | WARNING | ModelRepository | Model file not found: recommendation_model.pkl
+2026-02-14 14:22:42,762 | WARNING | ModelRepository | Model file not found: sentiment_model.pkl
+2026-02-14 14:22:42,763 | WARNING | ModelRepository | Model file not found: crash_model.pkl
+2026-02-14 14:22:42,763 | WARNING | ModelRepository | Model file not found: scaler.pkl
+2026-02-14 14:22:42,763 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 14:22:42,764 | WARNING | ModelRepository | Model not available: recommendation_model
+2026-02-14 14:28:29,627 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 14:28:29,634 | INFO | ModelRepository | Loading ML models...
+2026-02-14 14:28:29,635 | ERROR | ModelRepository | Failed to load recommendation_model: 
+2026-02-14 14:28:29,636 | ERROR | ModelRepository | Failed to load sentiment_model: 
+2026-02-14 14:28:29,636 | ERROR | ModelRepository | Failed to load crash_model: 
+2026-02-14 14:28:29,637 | ERROR | ModelRepository | Failed to load scaler: 
+2026-02-14 14:28:29,637 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 14:28:29,638 | WARNING | ModelRepository | Model not available: recommendation_model
+2026-02-14 14:30:30,837 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 14:30:30,838 | INFO | ModelRepository | Loading ML models...
+2026-02-14 14:30:30,838 | ERROR | ModelRepository | Failed to load recommendation_model: 
+2026-02-14 14:30:30,838 | ERROR | ModelRepository | Failed to load sentiment_model: 
+2026-02-14 14:30:30,839 | ERROR | ModelRepository | Failed to load crash_model: 
+2026-02-14 14:30:30,839 | ERROR | ModelRepository | Failed to load scaler: 
+2026-02-14 14:30:30,840 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 14:30:30,840 | WARNING | ModelRepository | Model not available: recommendation_model
+2026-02-14 15:10:50,810 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 15:10:50,810 | INFO | ModelRepository | Loading ML models...
+2026-02-14 15:10:51,986 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-14 15:10:52,028 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-14 15:10:52,065 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-14 15:10:52,066 | INFO | ModelRepository | Loaded model: scaler
+2026-02-14 15:10:52,066 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 15:16:09,098 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 15:16:09,099 | INFO | ModelRepository | Loading ML models...
+2026-02-14 15:16:10,009 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-14 15:16:10,046 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-14 15:16:10,075 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-14 15:16:10,076 | INFO | ModelRepository | Loaded model: scaler
+2026-02-14 15:16:10,076 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 15:16:10,077 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 15:16:12,798 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 15:16:12,799 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 15:16:12,801 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 15:16:12,805 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 15:16:12,808 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 15:16:12,809 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 15:16:12,819 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 15:16:12,819 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 15:16:12,820 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-14 15:16:12,820 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 15:16:12,822 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 15:16:12,825 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 15:16:12,825 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 15:16:12,825 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 15:16:13,567 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 15:16:13,581 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.789) based on 10 articles
+2026-02-14 15:16:13,582 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 15:16:13,584 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 15:16:13,585 | ERROR | RecommendationEngine | ML prediction failed: X has 4 features, but StandardScaler is expecting 10 features as input.
+2026-02-14 15:16:13,586 | INFO | RecommendationEngine | Recommendation for RELIANCE.NS: BUY (confidence: 0.67)
+2026-02-14 15:18:20,392 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 15:18:20,392 | INFO | ModelRepository | Loading ML models...
+2026-02-14 15:18:21,329 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-14 15:18:21,368 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-14 15:18:21,401 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-14 15:18:21,402 | INFO | ModelRepository | Loaded model: scaler
+2026-02-14 15:18:21,402 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 15:18:21,403 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-14 15:18:21,403 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-14 15:18:22,196 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-14 15:18:22,196 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-14 15:18:22,196 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-14 15:18:22,198 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-14 15:18:22,201 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-14 15:18:22,204 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-14 15:18:22,204 | INFO | CrashPredictorTest | Generating features
+2026-02-14 15:18:22,205 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-14 15:18:22,213 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-14 15:18:22,213 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-14 15:18:22,214 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-14 15:18:22,214 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 15:18:22,216 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 15:18:22,217 | INFO | CrashPredictorTest | Detecting regime
+2026-02-14 15:18:22,218 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 15:18:22,220 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 15:18:22,220 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-14 15:18:22,221 | INFO | CrashPredictor | Running crash prediction
+2026-02-14 15:18:22,223 | INFO | RiskEngine | Starting risk analysis
+2026-02-14 15:18:22,225 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-14 15:18:22,225 | INFO | RegimeDetector | Starting regime detection
+2026-02-14 15:18:22,228 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-14 15:18:22,229 | ERROR | CrashPredictor | Crash ML prediction failed: X has 5 features, but StandardScaler is expecting 10 features as input.
+2026-02-14 15:18:22,230 | INFO | CrashPredictor | Crash prediction completed
+2026-02-14 15:20:56,903 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-14 15:20:56,903 | INFO | ModelRepository | Loading ML models...
+2026-02-14 15:20:57,742 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-14 15:20:57,786 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-14 15:20:57,816 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-14 15:20:57,817 | INFO | ModelRepository | Loaded model: scaler
+2026-02-14 15:20:57,818 | INFO | ModelRepository | All models loaded successfully
+2026-02-14 15:20:57,818 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-14 15:20:57,818 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-14 15:20:57,819 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-14 15:20:58,356 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-14 15:20:58,396 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-14 15:20:58,397 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.789) using VADER fallback
+2026-02-15 19:09:38,139 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-15 19:09:39,598 | INFO | StockFetcher | Fetched 251 rows for AAPL
+2026-02-15 19:09:39,598 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 251
+2026-02-15 19:09:39,604 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:09:39,607 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:09:39,610 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 251
+2026-02-15 19:09:39,610 | INFO | FeatureEngineer | Starting feature engineering. Rows: 251
+2026-02-15 19:09:39,618 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:09:39,619 | INFO | FeatureEngineer | Feature engineering complete. Rows: 52
+2026-02-15 19:09:39,619 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:09:39,624 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.40
+2026-02-15 19:13:53,985 | INFO | StockFetcher | Fetching data for AAPL period=1y interval=1d
+2026-02-15 19:13:55,331 | INFO | StockFetcher | Fetched 251 rows for AAPL
+2026-02-15 19:13:55,331 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 251
+2026-02-15 19:13:55,332 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:13:55,334 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:13:55,335 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 251
+2026-02-15 19:13:55,336 | INFO | FeatureEngineer | Starting feature engineering. Rows: 251
+2026-02-15 19:13:55,340 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:13:55,341 | INFO | FeatureEngineer | Feature engineering complete. Rows: 52
+2026-02-15 19:13:55,342 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:13:55,344 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.40
+2026-02-15 19:14:54,684 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:14:54,685 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:14:55,588 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:14:55,630 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:14:55,662 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:14:55,663 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:14:55,663 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:14:55,664 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:14:55,664 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:14:55,664 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:14:57,676 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:14:57,687 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:14:57,687 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:15:53,381 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:15:53,382 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:15:54,333 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:15:54,376 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:15:54,428 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:15:54,429 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:15:54,430 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:15:54,431 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-15 19:15:55,554 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-15 19:15:55,554 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-15 19:15:55,556 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:15:55,558 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:15:55,559 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-15 19:15:55,560 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-15 19:15:55,572 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:15:55,578 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-15 19:15:55,578 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:15:55,578 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:15:55,580 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:15:55,580 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:15:55,580 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:15:55,581 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:15:56,572 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:15:56,581 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:15:56,582 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:15:56,582 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:15:56,584 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:15:56,585 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:17:03,549 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:17:03,549 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:17:04,516 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:17:04,554 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:17:04,585 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:17:04,586 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:17:04,586 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:17:04,605 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-15 19:17:06,222 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-15 19:17:06,222 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-15 19:17:06,224 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:17:06,226 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:17:06,229 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-15 19:17:06,230 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-15 19:17:06,233 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:17:06,233 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-15 19:17:06,234 | INFO | GoalEngine | Analyzing goal for RELIANCE.NS
+2026-02-15 19:17:06,234 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:17:06,234 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:06,235 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:06,236 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:17:06,236 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:17:06,236 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:17:07,122 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:17:07,127 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:17:07,127 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:17:07,127 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:17:07,128 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:17:07,129 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:17:07,129 | INFO | PortfolioDoctor | Running portfolio diagnosis for RELIANCE.NS
+2026-02-15 19:17:07,129 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-15 19:17:07,146 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:07,148 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:07,149 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:17:07,150 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:17:07,150 | INFO | HealthScoreEngine | Health Score calculated: 81 (EXCELLENT)
+2026-02-15 19:17:07,150 | INFO | CrashPredictor | Running crash prediction
+2026-02-15 19:17:07,151 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:07,152 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:07,153 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:17:07,154 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:17:07,155 | ERROR | CrashPredictor | Crash ML prediction failed: X has 5 features, but StandardScaler is expecting 10 features as input.
+2026-02-15 19:17:07,155 | INFO | CrashPredictor | Crash prediction completed
+2026-02-15 19:17:07,155 | INFO | StressTestingEngine | Running stress test
+2026-02-15 19:17:07,156 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:07,157 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:07,158 | INFO | StressTestingEngine | Stress test completed
+2026-02-15 19:17:07,158 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-15 19:17:07,159 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:07,161 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:07,161 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:17:07,162 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:17:07,162 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:17:08,040 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:17:08,045 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:17:08,045 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:17:08,046 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:17:08,047 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:17:08,047 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:17:08,048 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:17:08,049 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:17:08,049 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:17:08,049 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:17:08,050 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:17:08,808 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:17:08,813 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:17:08,813 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:17:08,813 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:17:08,814 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:17:08,815 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:17:08,815 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-15 19:17:08,815 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-15 19:17:08,816 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-15 19:17:08,816 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-15 19:17:08,816 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-15 19:17:08,816 | INFO | PortfolioDoctor | Portfolio diagnosis completed for RELIANCE.NS
+2026-02-15 19:17:08,816 | INFO | GoalEngine | Goal analysis completed for RELIANCE.NS
+2026-02-15 19:18:32,205 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:18:32,205 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:18:33,167 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:18:33,203 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:18:33,236 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:18:33,237 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:18:33,237 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:18:33,238 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-15 19:18:34,429 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-15 19:18:34,430 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-15 19:18:34,431 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:18:34,432 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:18:34,434 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-15 19:18:34,434 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-15 19:18:34,437 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:18:34,438 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-15 19:18:34,438 | INFO | BacktestingEngine | Running backtest for RELIANCE.NS
+2026-02-15 19:18:34,439 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:34,440 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:34,441 | INFO | RiskEngine | Risk analysis complete. Risk score: 20.96
+2026-02-15 19:18:34,441 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:34,442 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:34,442 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:35,388 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:35,394 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:35,395 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:35,395 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:35,396 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.51)
+2026-02-15 19:18:35,397 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:35,398 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:35,398 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:35,399 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.29
+2026-02-15 19:18:35,399 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:35,399 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:35,399 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:36,309 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:36,314 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:36,314 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:36,315 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:36,316 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.65)
+2026-02-15 19:18:36,316 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:36,317 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:36,317 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:36,318 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.43
+2026-02-15 19:18:36,318 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:36,319 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:36,320 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:37,030 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:37,038 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:37,038 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:37,039 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:37,040 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.72)
+2026-02-15 19:18:37,041 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:37,041 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:37,042 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:37,043 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.34
+2026-02-15 19:18:37,044 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:37,044 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:37,044 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:37,847 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:37,852 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:37,852 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:37,853 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:37,854 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.71)
+2026-02-15 19:18:37,855 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:37,855 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:37,855 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:37,856 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.24
+2026-02-15 19:18:37,856 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:37,857 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:37,857 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:38,664 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:38,671 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:38,671 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:38,671 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:38,672 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.71)
+2026-02-15 19:18:38,673 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:38,673 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:38,674 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:38,674 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.65
+2026-02-15 19:18:38,675 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:38,675 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:38,675 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:39,483 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:39,493 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:39,493 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:39,494 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:39,496 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:39,496 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:39,497 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:39,497 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:39,499 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.90
+2026-02-15 19:18:39,499 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:39,500 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:39,502 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:40,302 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:40,308 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:40,308 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:40,309 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:40,310 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.76)
+2026-02-15 19:18:40,311 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:40,311 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:40,312 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:40,313 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.83
+2026-02-15 19:18:40,313 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:40,313 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:40,313 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:41,122 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:41,132 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:41,133 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:41,134 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:41,136 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-15 19:18:41,137 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:41,138 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:41,139 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:41,142 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.73
+2026-02-15 19:18:41,143 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:41,144 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:41,146 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:41,941 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:41,946 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:41,947 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:41,947 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:41,949 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-15 19:18:41,949 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:41,950 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:41,950 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:41,951 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.64
+2026-02-15 19:18:41,951 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:41,952 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:41,953 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:43,134 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:43,144 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:43,144 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:43,144 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:43,146 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-15 19:18:43,147 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:43,147 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:43,148 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:43,149 | INFO | RiskEngine | Risk analysis complete. Risk score: 26.54
+2026-02-15 19:18:43,150 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:43,150 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:43,150 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:43,943 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:43,948 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:43,949 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:43,949 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:43,951 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-15 19:18:43,951 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:43,951 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:43,952 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:43,954 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.56
+2026-02-15 19:18:43,955 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:43,955 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:43,956 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:45,223 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:45,232 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:45,234 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:45,238 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:45,247 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-15 19:18:45,251 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:45,258 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:45,258 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:45,261 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.55
+2026-02-15 19:18:45,261 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:45,261 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:45,262 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:46,048 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:46,057 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:46,057 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:46,058 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:46,060 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:46,060 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:46,060 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:46,061 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:46,063 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.52
+2026-02-15 19:18:46,065 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:46,065 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:46,066 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:47,007 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:47,013 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:47,014 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:47,014 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:47,015 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:47,016 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:47,016 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:47,016 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:47,018 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.49
+2026-02-15 19:18:47,019 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:47,019 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:47,020 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:47,794 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:47,802 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:47,802 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:47,804 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:47,806 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:47,807 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:47,807 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:47,809 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:47,812 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.47
+2026-02-15 19:18:47,812 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:47,812 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:47,812 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:48,672 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:48,680 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:48,681 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:48,681 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:48,683 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:48,684 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:48,685 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:48,686 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:48,688 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.43
+2026-02-15 19:18:48,688 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:48,688 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:48,689 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:49,522 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:49,530 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:49,531 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:49,531 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:49,533 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:49,533 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:49,534 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:49,534 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:49,536 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.41
+2026-02-15 19:18:49,538 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:49,538 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:49,539 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:50,343 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:50,354 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:50,365 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:50,368 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:50,376 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:50,377 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:50,377 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:18:50,377 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:18:50,379 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:18:50,380 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:18:50,381 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:18:50,381 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:18:51,259 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:18:51,269 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:18:51,269 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:18:51,269 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:18:51,271 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:18:51,271 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:18:51,272 | INFO | BacktestingEngine | Backtest completed for RELIANCE.NS
+2026-02-15 19:19:39,400 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:19:39,400 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:19:40,330 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:19:40,364 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:19:40,395 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:19:40,396 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:19:40,397 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:19:40,397 | INFO | CrashPredictorTest | Fetching stock data for RELIANCE.NS
+2026-02-15 19:19:40,397 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-15 19:19:41,837 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-15 19:19:41,837 | INFO | CrashPredictorTest | Cleaning stock data
+2026-02-15 19:19:41,838 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-15 19:19:41,839 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:19:41,840 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:19:41,842 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-15 19:19:41,842 | INFO | CrashPredictorTest | Generating features
+2026-02-15 19:19:41,842 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-15 19:19:41,846 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:19:41,846 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-15 19:19:41,846 | INFO | CrashPredictorTest | Analyzing risk
+2026-02-15 19:19:41,846 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:19:41,848 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:19:41,849 | INFO | CrashPredictorTest | Detecting regime
+2026-02-15 19:19:41,849 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:19:41,850 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:19:41,851 | INFO | CrashPredictorTest | Running crash predictor
+2026-02-15 19:19:41,851 | INFO | CrashPredictor | Running crash prediction
+2026-02-15 19:19:41,852 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:19:41,853 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:19:41,853 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:19:41,854 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:19:41,855 | ERROR | CrashPredictor | Crash ML prediction failed: X has 5 features, but StandardScaler is expecting 10 features as input.
+2026-02-15 19:19:41,855 | INFO | CrashPredictor | Crash prediction completed
+2026-02-15 19:20:29,323 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-15 19:20:29,323 | INFO | ModelRepository | Loading ML models...
+2026-02-15 19:20:30,296 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-15 19:20:30,335 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-15 19:20:30,373 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-15 19:20:30,376 | INFO | ModelRepository | Loaded model: scaler
+2026-02-15 19:20:30,376 | INFO | ModelRepository | All models loaded successfully
+2026-02-15 19:20:30,385 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-15 19:20:32,780 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-15 19:20:32,780 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-15 19:20:32,781 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-15 19:20:32,783 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-15 19:20:32,784 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-15 19:20:32,784 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-15 19:20:32,788 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-15 19:20:32,788 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-15 19:20:32,789 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-15 19:20:32,789 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:20:32,790 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:20:32,790 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:20:32,791 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:20:32,791 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:20:33,862 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:20:33,867 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:20:33,868 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:20:33,868 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:20:33,869 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:20:33,869 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-15 19:20:33,870 | INFO | RiskEngine | Starting risk analysis
+2026-02-15 19:20:33,871 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.39
+2026-02-15 19:20:33,872 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-15 19:20:33,872 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-15 19:20:33,872 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-15 19:20:34,684 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-15 19:20:34,692 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-15 19:20:34,693 | INFO | SentimentEngine | Sentiment analysis complete: NEGATIVE (-0.146) using VADER fallback
+2026-02-15 19:20:34,693 | INFO | RegimeDetector | Starting regime detection
+2026-02-15 19:20:34,695 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.74)
+2026-02-15 19:20:34,696 | INFO | RecommendationEngine | Recommendation: HOLD
+2026-02-15 19:20:34,696 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-15 19:20:34,696 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-15 19:20:34,697 | INFO | ConfidenceEngine | Confidence calculated: 0.57
+2026-02-15 19:20:34,697 | INFO | TrustScoreEngine | Trust Score calculated: 56 (MODERATE)
+2026-02-15 19:20:34,697 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-17 15:26:42,127 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-02-17 15:26:42,128 | INFO | ModelRepository | Loading ML models...
+2026-02-17 15:26:43,559 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-02-17 15:26:43,602 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-02-17 15:26:43,637 | INFO | ModelRepository | Loaded model: crash_model
+2026-02-17 15:26:43,638 | INFO | ModelRepository | Loaded model: scaler
+2026-02-17 15:26:43,639 | INFO | ModelRepository | All models loaded successfully
+2026-02-17 15:26:43,658 | INFO | StockFetcher | Fetching data for RELIANCE.NS period=1y interval=1d
+2026-02-17 15:26:44,918 | INFO | StockFetcher | Fetched 248 rows for RELIANCE.NS
+2026-02-17 15:26:44,918 | INFO | DataCleaner | Starting cleaning. Rows before cleaning: 248
+2026-02-17 15:26:44,948 | INFO | DataCleaner | Removed 0 duplicate rows
+2026-02-17 15:26:44,958 | INFO | DataCleaner | Missing values before: 0, after: 0
+2026-02-17 15:26:44,965 | INFO | DataCleaner | Cleaning complete. Rows after cleaning: 248
+2026-02-17 15:26:44,966 | INFO | FeatureEngineer | Starting feature engineering. Rows: 248
+2026-02-17 15:26:44,977 | INFO | FeatureEngineer | Dropped 199 rows due to NaN
+2026-02-17 15:26:44,978 | INFO | FeatureEngineer | Feature engineering complete. Rows: 49
+2026-02-17 15:26:44,979 | INFO | GoalEngine | Analyzing goal for RELIANCE.NS
+2026-02-17 15:26:44,980 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-17 15:26:44,980 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:44,984 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:44,985 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-17 15:26:44,986 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-17 15:26:44,987 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-17 15:26:46,232 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-17 15:26:46,238 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-17 15:26:46,238 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.585) using VADER fallback
+2026-02-17 15:26:46,238 | INFO | RegimeDetector | Starting regime detection
+2026-02-17 15:26:46,240 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-17 15:26:46,240 | INFO | RecommendationEngine | Recommendation: BUY
+2026-02-17 15:26:46,241 | INFO | PortfolioDoctor | Running portfolio diagnosis for RELIANCE.NS
+2026-02-17 15:26:46,241 | INFO | HealthScoreEngine | Calculating portfolio health score
+2026-02-17 15:26:46,242 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:46,243 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:46,244 | INFO | RegimeDetector | Starting regime detection
+2026-02-17 15:26:46,245 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-17 15:26:46,245 | INFO | HealthScoreEngine | Health Score calculated: 80 (EXCELLENT)
+2026-02-17 15:26:46,245 | INFO | CrashPredictor | Running crash prediction
+2026-02-17 15:26:46,246 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:46,247 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:46,247 | INFO | RegimeDetector | Starting regime detection
+2026-02-17 15:26:46,248 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-17 15:26:46,249 | ERROR | CrashPredictor | Crash ML prediction failed: X has 5 features, but StandardScaler is expecting 10 features as input.
+2026-02-17 15:26:46,249 | INFO | CrashPredictor | Crash prediction completed
+2026-02-17 15:26:46,249 | INFO | StressTestingEngine | Running stress test
+2026-02-17 15:26:46,249 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:46,250 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:46,251 | INFO | StressTestingEngine | Stress test completed
+2026-02-17 15:26:46,251 | INFO | ExplainabilityEngine | Generating explanation for RELIANCE.NS
+2026-02-17 15:26:46,251 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:46,252 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:46,252 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-17 15:26:46,252 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-17 15:26:46,253 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-17 15:26:47,647 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-17 15:26:47,652 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-17 15:26:47,652 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.585) using VADER fallback
+2026-02-17 15:26:47,653 | INFO | RegimeDetector | Starting regime detection
+2026-02-17 15:26:47,654 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-17 15:26:47,654 | INFO | RecommendationEngine | Generating recommendation for RELIANCE.NS
+2026-02-17 15:26:47,655 | INFO | RiskEngine | Starting risk analysis
+2026-02-17 15:26:47,656 | INFO | RiskEngine | Risk analysis complete. Risk score: 25.40
+2026-02-17 15:26:47,656 | INFO | SentimentEngine | Starting sentiment analysis for RELIANCE.NS
+2026-02-17 15:26:47,656 | INFO | SentimentEngine | Fetching news using cleaned symbol: RELIANCE
+2026-02-17 15:26:47,656 | INFO | NewsFetcher | Fetching news for query: RELIANCE
+2026-02-17 15:26:48,678 | INFO | NewsFetcher | Fetched 10 news articles
+2026-02-17 15:26:48,683 | ERROR | SentimentEngine | Sentiment ML prediction failed: X has 2 features, but RandomForestClassifier is expecting 8 features as input.
+2026-02-17 15:26:48,684 | INFO | SentimentEngine | Sentiment analysis complete: POSITIVE (0.585) using VADER fallback
+2026-02-17 15:26:48,684 | INFO | RegimeDetector | Starting regime detection
+2026-02-17 15:26:48,685 | INFO | RegimeDetector | Regime detected: SIDEWAYS (confidence: 0.75)
+2026-02-17 15:26:48,685 | INFO | RecommendationEngine | Recommendation: BUY
+2026-02-17 15:26:48,686 | INFO | TrustScoreEngine | Calculating Trust Score
+2026-02-17 15:26:48,686 | INFO | ConfidenceEngine | Calculating overall confidence
+2026-02-17 15:26:48,686 | INFO | ConfidenceEngine | Confidence calculated: 0.70
+2026-02-17 15:26:48,686 | INFO | TrustScoreEngine | Trust Score calculated: 69 (HIGH)
+2026-02-17 15:26:48,686 | INFO | ExplainabilityEngine | Explanation generated for RELIANCE.NS
+2026-02-17 15:26:48,686 | INFO | PortfolioDoctor | Portfolio diagnosis completed for RELIANCE.NS
+2026-02-17 15:26:48,687 | INFO | GoalEngine | Goal analysis completed for RELIANCE.NS

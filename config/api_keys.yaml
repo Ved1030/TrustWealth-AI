@@ -1,0 +1,13 @@
+# config/api_keys.yaml
+
+news_api:
+  key: "15981883855a4ad6a0eebaee05d405a4"
+
+alpha_vantage:
+  key: "YOUR_ALPHA_VANTAGE_KEY"
+
+finnhub:
+  key: "YOUR_FINNHUB_KEY"
+
+openai:
+  key: "OPTIONAL_IF_USED"
