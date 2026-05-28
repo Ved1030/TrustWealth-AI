@@ -1,9 +1,21 @@
 import logging
 import os
+import errno
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
 
 from backend.config import config
+
+
+class SafeRotatingFileHandler(RotatingFileHandler):
+    def doRollover(self):
+        try:
+            super().doRollover()
+        except (OSError, PermissionError) as e:
+            if getattr(e, "winerror", None) == 32:
+                pass
+            else:
+                raise
 
 
 class LoggerManager:
@@ -36,7 +48,7 @@ class LoggerManager:
 
         Path("logs").mkdir(exist_ok=True)
 
-        file_handler = RotatingFileHandler(
+        file_handler = SafeRotatingFileHandler(
             log_file,
             maxBytes=5 * 1024 * 1024,
             backupCount=5

@@ -1,7 +1,8 @@
 # backend/routes/trust_routes.py
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from backend.services.trust_service import TrustService
+from backend.services.trust_comparison_service import comparison_service
 from utils.logger import LoggerManager
 
 
@@ -30,7 +31,25 @@ service = TrustService()
 
 
 # =====================================================
-# TRUST SCORE ENDPOINT
+# TRUST COMPARISON (must be before {symbol} catch-all)
+# =====================================================
+
+@router.get("/compare")
+def get_trust_comparison(symbol_a: str = Query(...), symbol_b: str = Query(...)):
+    try:
+        result = comparison_service.compare(symbol_a.upper(), symbol_b.upper())
+        if not result.get("success"):
+            raise HTTPException(status_code=404, detail=result.get("message", "Comparison failed"))
+        return result
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Trust comparison failed: {str(e)}")
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+# =====================================================
+# TRUST SCORE ENDPOINT (catch-all, keep last)
 # =====================================================
 
 @router.get("/{symbol}")

@@ -1,43 +1,38 @@
-import yfinance as yf
-import pandas as pd
+from typing import Optional, List, Dict, Any
+from data_layer.stock_fetcher import fetcher, EMPTY_RESPONSE
+from data_layer.symbol_resolver import SymbolResolver
 
 
 class StockService:
+    def fetch_stock(self, symbol: str) -> Optional[Dict[str, Any]]:
+        result = fetcher.fetch_live(symbol)
+        if result.get("success"):
+            return result
+        return None
 
-    def fetch_stock(self, symbol: str):
+    def fetch_live(self, symbol: str) -> Dict[str, Any]:
+        return fetcher.fetch_live(symbol)
 
-        try:
+    def fetch_history(
+        self,
+        symbol: str,
+        range_key: str = "1M",
+        period: Optional[str] = None,
+        interval: Optional[str] = None,
+    ) -> Dict[str, Any]:
+        return fetcher.fetch_history(symbol, range_key, period, interval)
 
-            df = yf.download(
-                symbol,
-                period="5d",
-                interval="1d",
-                auto_adjust=True,
-                progress=False
-            )
+    def fetch_multiple(
+        self, symbols: List[str]
+    ) -> List[Dict[str, Any]]:
+        return fetcher.fetch_ticker_batch(symbols)
 
-            if df is None or df.empty:
-                return None
+    def fetch_indices(self) -> List[Dict[str, Any]]:
+        from data_layer.realtime_fetcher import INDICES
+        return fetcher.fetch_ticker_batch(INDICES)
 
-            # Flatten MultiIndex safely
-            if isinstance(df.columns, pd.MultiIndex):
-                df.columns = df.columns.get_level_values(0)
-
-            df = df.reset_index()
-
-            # Convert column names to lowercase safely
-            df.columns = [str(col).lower() for col in df.columns]
-
-            # Remove duplicate columns
-            df = df.loc[:, ~df.columns.duplicated()]
-
-            return df
-
-        except Exception as e:
-
-            print("Fetch error:", e)
-
-            return None
+    def normalize_symbol(self, symbol: str) -> str:
+        return SymbolResolver.resolve(symbol)
 
 
 service = StockService()

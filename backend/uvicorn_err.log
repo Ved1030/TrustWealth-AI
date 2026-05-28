@@ -1,0 +1,2777 @@
+INFO:     Will watch for changes in these directories: ['D:\\trustwealth-ai']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [33228] using WatchFiles
+2026-05-27 15:45:17,223 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 15:45:17,224 | INFO | ModelRepository | Loading ML models...
+2026-05-27 15:45:18,668 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 15:45:18,746 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 15:45:18,811 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 15:45:18,812 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 15:45:18,813 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [17612]
+INFO:     Waiting for application startup.
+2026-05-27 15:45:19,357 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'data_layer\__init__.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 16:14:46,841 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [17612]
+WARNING:  WatchFiles detected changes in 'backend\routes\market_routes.py', 'data_layer\stock_fetcher.py', 'backend\services\stock_service.py', 'data_layer\market_cache.py', 'backend\routes\stock_routes.py', 'data_layer\realtime_fetcher.py', 'data_layer\symbol_resolver.py'. Reloading...
+C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py:84: RuntimeWarning: coroutine 'Server.serve' was never awaited
+  pass
+RuntimeWarning: Enable tracemalloc to get the object allocation traceback
+2026-05-27 16:14:50,539 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:14:50,540 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:14:53,985 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:14:54,151 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:14:54,229 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:14:54,231 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:14:54,231 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [32872]
+INFO:     Waiting for application startup.
+2026-05-27 16:14:55,118 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'data_layer\stock_fetcher.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 16:20:23,025 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32872]
+WARNING:  WatchFiles detected changes in 'data_layer\__init__.py'. Reloading...
+2026-05-27 16:20:26,561 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:20:26,563 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:20:29,410 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:20:29,781 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:20:30,233 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:20:30,236 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:20:30,248 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [56572]
+INFO:     Waiting for application startup.
+2026-05-27 16:20:31,609 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 16:20:31,614 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 16:20:35,274 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:20:35,295 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:20:38,884 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:20:39,187 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:20:39,462 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:20:39,466 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:20:39,469 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [58700]
+INFO:     Waiting for application startup.
+2026-05-27 16:20:40,141 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'data_layer\news_fetcher.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 16:41:10,186 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [58700]
+WARNING:  WatchFiles detected changes in 'backend\routes\market_routes.py', 'ai_engine\sentiment_engine.py', 'backend\services\sentiment_service.py', 'backend\routes\sentiment_routes.py'. Reloading...
+2026-05-27 16:41:12,908 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:41:12,913 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:41:14,361 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:41:14,404 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:41:14,544 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:41:14,549 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:41:14,558 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [54708]
+INFO:     Waiting for application startup.
+2026-05-27 16:41:15,381 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 16:41:15,386 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 16:41:18,800 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:41:18,801 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:41:21,660 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:41:22,024 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:41:22,259 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:41:22,262 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:41:22,265 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [68404]
+INFO:     Waiting for application startup.
+2026-05-27 16:41:23,033 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'data_layer\news_fetcher.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 16:46:17,204 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [68404]
+WARNING:  WatchFiles detected changes in 'data_layer\news_fetcher.py'. Reloading...
+2026-05-27 16:46:19,593 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:46:19,612 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:46:20,992 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:46:21,038 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:46:21,078 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:46:21,079 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:46:21,080 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [30488]
+INFO:     Waiting for application startup.
+2026-05-27 16:46:21,378 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 16:46:21,381 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 16:46:23,769 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:46:23,788 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:46:26,053 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:46:26,297 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:46:26,502 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:46:26,521 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:46:26,522 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [52608]
+INFO:     Waiting for application startup.
+2026-05-27 16:46:27,036 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\analytics_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 16:56:22,502 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [52608]
+WARNING:  WatchFiles detected changes in 'backend\routes\analytics_routes.py', 'backend\main.py'. Reloading...
+2026-05-27 16:56:24,581 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:56:24,581 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:56:25,851 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:56:25,933 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:56:25,988 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:56:25,990 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:56:25,990 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [42700]
+INFO:     Waiting for application startup.
+2026-05-27 16:56:26,210 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 16:56:26,212 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+WARNING:  WatchFiles detected changes in 'backend\main.py'. Reloading...
+2026-05-27 16:56:28,343 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:56:28,344 | INFO | ModelRepository | Loading ML models...
+2026-05-27 16:56:29,618 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:56:29,695 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:56:29,743 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:56:29,744 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:56:29,744 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [59548]
+INFO:     Waiting for application startup.
+2026-05-27 16:56:29,951 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 16:56:29,952 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 16:56:31,918 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 16:56:31,918 | INFO | ModelRepository | Loading ML models...
+WARNING:  WatchFiles detected changes in 'ai_engine\sentiment_engine.py'. Reloading...
+2026-05-27 16:56:33,265 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 16:56:33,312 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 16:56:33,489 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 16:56:33,492 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 16:56:33,493 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [46084]
+INFO:     Waiting for application startup.
+2026-05-27 16:56:34,347 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 17:01:30,540 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [46084]
+2026-05-27 17:01:32,471 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 17:01:32,471 | INFO | ModelRepository | Loading ML models...
+2026-05-27 17:01:33,660 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 17:01:33,732 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 17:01:33,771 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 17:01:33,772 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 17:01:33,772 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [6716]
+INFO:     Waiting for application startup.
+2026-05-27 17:01:33,967 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'data_layer\news_fetcher.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 18:23:07,244 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [6716]
+WARNING:  WatchFiles detected changes in 'data_layer\news_fetcher.py'. Reloading...
+2026-05-27 18:23:12,059 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 18:23:12,060 | INFO | ModelRepository | Loading ML models...
+2026-05-27 18:23:15,532 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 18:23:15,689 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 18:23:15,829 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 18:23:15,832 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 18:23:15,833 | INFO | ModelRepository | All models loaded successfully
+INFO:     Started server process [38336]
+INFO:     Waiting for application startup.
+2026-05-27 18:23:16,296 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\search_resolution_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 19:09:45,261 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [38336]
+WARNING:  WatchFiles detected changes in 'backend\routes\recommendations_routes.py', 'backend\main.py', 'test_recs.py', 'backend\routes\search_routes.py', 'backend\services\recommendations_service.py'. Reloading...
+2026-05-27 19:09:47,537 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 25, in __init__
+    self.model_repo = ModelRepository()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 75, in __init__
+    self.logger.info(
+Message: 'ModelRepository initialized | models_dir=D:\\trustwealth-ai\\models'
+Arguments: ()
+2026-05-27 19:09:47,550 | INFO | ModelRepository | Loading ML models...
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 94, in load_models
+    self.logger.info(
+Message: 'Loading ML models...'
+Arguments: ()
+2026-05-27 19:09:49,213 | INFO | ModelRepository | Loaded model: recommendation_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: recommendation_model'
+Arguments: ()
+2026-05-27 19:09:49,285 | INFO | ModelRepository | Loaded model: sentiment_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: sentiment_model'
+Arguments: ()
+2026-05-27 19:09:49,339 | INFO | ModelRepository | Loaded model: crash_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: crash_model'
+Arguments: ()
+2026-05-27 19:09:49,351 | INFO | ModelRepository | Loaded model: scaler
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: scaler'
+Arguments: ()
+2026-05-27 19:09:49,360 | INFO | ModelRepository | All models loaded successfully
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 123, in load_models
+    self.logger.info(
+Message: 'All models loaded successfully'
+Arguments: ()
+2026-05-27 19:09:49,571 | INFO | SearchResolutionService | Loaded 154 company mappings
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 146, in <module>
+    from backend.routes import search_routes as search_routes_module
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\search_routes.py", line 3, in <module>
+    from backend.services.search_resolution_service import service as search_service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 183, in <module>
+    service = SearchResolutionService()
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 37, in __init__
+    self._load_mappings()
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 45, in _load_mappings
+    logger.info(f"Loaded {len(self.company_map)} company mappings")
+Message: 'Loaded 154 company mappings'
+Arguments: ()
+INFO:     Started server process [65688]
+INFO:     Waiting for application startup.
+2026-05-27 19:09:49,588 | INFO | Main | TrustWealth AI Backend Started Successfully
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 29, in __call__
+    return await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\exceptions.py", line 49, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 725, in app
+    await self.lifespan(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 226, in __aenter__
+    await self._router._startup()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 4556, in _startup
+    handler()
+  File "D:\trustwealth-ai\backend\main.py", line 185, in startup_event
+    logger.info("TrustWealth AI Backend Started Successfully")
+Message: 'TrustWealth AI Backend Started Successfully'
+Arguments: ()
+INFO:     Application startup complete.
+2026-05-27 19:09:49,609 | INFO | Main | TrustWealth AI Backend Shutdown
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 204, in merged_lifespan
+    yield None  # old ASGI compatibility
+    ^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 204, in merged_lifespan
+    yield None  # old ASGI compatibility
+    ^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 204, in merged_lifespan
+    yield None  # old ASGI compatibility
+    ^^^^^^^^^^
+  [Previous line repeated 13 more times]
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 62, in __exit__
+    self.close()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 70, in close
+    _cancel_all_tasks(loop)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 206, in _cancel_all_tasks
+    loop.run_until_complete(tasks.gather(*to_cancel, return_exceptions=True))
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 29, in __call__
+    return await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\exceptions.py", line 49, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 725, in app
+    await self.lifespan(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 235, in __aexit__
+    await self.gen.athrow(value)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 229, in __aexit__
+    await self._router._shutdown()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 4572, in _shutdown
+    handler()
+  File "D:\trustwealth-ai\backend\main.py", line 195, in shutdown_event
+    logger.info("TrustWealth AI Backend Shutdown")
+Message: 'TrustWealth AI Backend Shutdown'
+Arguments: ()
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 19:09:51,527 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 25, in __init__
+    self.model_repo = ModelRepository()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 75, in __init__
+    self.logger.info(
+Message: 'ModelRepository initialized | models_dir=D:\\trustwealth-ai\\models'
+Arguments: ()
+2026-05-27 19:09:51,554 | INFO | ModelRepository | Loading ML models...
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 94, in load_models
+    self.logger.info(
+Message: 'Loading ML models...'
+Arguments: ()
+2026-05-27 19:09:52,842 | INFO | ModelRepository | Loaded model: recommendation_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: recommendation_model'
+Arguments: ()
+2026-05-27 19:09:52,917 | INFO | ModelRepository | Loaded model: sentiment_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: sentiment_model'
+Arguments: ()
+2026-05-27 19:09:52,963 | INFO | ModelRepository | Loaded model: crash_model
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: crash_model'
+Arguments: ()
+2026-05-27 19:09:52,971 | INFO | ModelRepository | Loaded model: scaler
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 116, in load_models
+    self._load_single_model(
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 158, in _load_single_model
+    self.logger.info(
+Message: 'Loaded model: scaler'
+Arguments: ()
+2026-05-27 19:09:52,979 | INFO | ModelRepository | All models loaded successfully
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 10, in <module>
+    from backend.routes import (
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\sentiment_routes.py", line 4, in <module>
+    from backend.services.sentiment_service import service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 81, in <module>
+    service = SentimentService()
+  File "D:\trustwealth-ai\backend\services\sentiment_service.py", line 11, in __init__
+    self.engine = SentimentEngine()
+  File "D:\trustwealth-ai\ai_engine\sentiment_engine.py", line 26, in __init__
+    self.sentiment_model = self.model_repo.get_model("sentiment_model")
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 181, in get_model
+    self.load_models()
+  File "D:\trustwealth-ai\backend\repositories\model_repository.py", line 123, in load_models
+    self.logger.info(
+Message: 'All models loaded successfully'
+Arguments: ()
+2026-05-27 19:09:53,159 | INFO | SearchResolutionService | Loaded 154 company mappings
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 71, in serve
+    await self._serve(sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 78, in _serve
+    config.load()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\config.py", line 439, in load
+    self.loaded_app = import_from_string(self.app)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\importer.py", line 19, in import_from_string
+    module = importlib.import_module(module_str)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\main.py", line 146, in <module>
+    from backend.routes import search_routes as search_routes_module
+  File "<frozen importlib._bootstrap>", line 1415, in _handle_fromlist
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\routes\search_routes.py", line 3, in <module>
+    from backend.services.search_resolution_service import service as search_service
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 183, in <module>
+    service = SearchResolutionService()
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 37, in __init__
+    self._load_mappings()
+  File "D:\trustwealth-ai\backend\services\search_resolution_service.py", line 45, in _load_mappings
+    logger.info(f"Loaded {len(self.company_map)} company mappings")
+Message: 'Loaded 154 company mappings'
+Arguments: ()
+INFO:     Started server process [62680]
+INFO:     Waiting for application startup.
+2026-05-27 19:09:53,193 | INFO | Main | TrustWealth AI Backend Started Successfully
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 29, in __call__
+    return await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\exceptions.py", line 49, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 725, in app
+    await self.lifespan(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 226, in __aenter__
+    await self._router._startup()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 4556, in _startup
+    handler()
+  File "D:\trustwealth-ai\backend\main.py", line 185, in startup_event
+    logger.info("TrustWealth AI Backend Started Successfully")
+Message: 'TrustWealth AI Backend Started Successfully'
+Arguments: ()
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'utils\logger.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 19:14:50,264 | INFO | Main | TrustWealth AI Backend Shutdown
+--- Logging error ---
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 80, in emit
+    self.doRollover()
+    ~~~~~~~~~~~~~~~^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 185, in doRollover
+    self.rotate(self.baseFilename, dfn)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\logging\handlers.py", line 121, in rotate
+    os.rename(source, dest)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\trustwealth-ai\\logs\\app.log' -> 'D:\\trustwealth-ai\\logs\\app.log.1'
+Call stack:
+  File "<string>", line 1, in <module>
+    from multiprocessing.spawn import spawn_main; spawn_main(parent_pid=33228, pipe_handle=584)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 313, in _bootstrap
+    self.run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 712, in run_until_complete
+    self.run_forever()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 683, in run_forever
+    self._run_once()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2042, in _run_once
+    handle._run()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 86, in main
+    await app(scope, self.receive, self.send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\middleware\proxy_headers.py", line 29, in __call__
+    return await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\errors.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\base.py", line 103, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\cors.py", line 79, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\middleware\exceptions.py", line 49, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 725, in app
+    await self.lifespan(scope, receive, send)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 694, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 221, in __aexit__
+    await anext(self.gen)
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 201, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 229, in __aexit__
+    await self._router._shutdown()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\fastapi\routing.py", line 4572, in _shutdown
+    handler()
+  File "D:\trustwealth-ai\backend\main.py", line 195, in shutdown_event
+    logger.info("TrustWealth AI Backend Shutdown")
+Message: 'TrustWealth AI Backend Shutdown'
+Arguments: ()
+INFO:     Application shutdown complete.
+INFO:     Finished server process [62680]
+2026-05-27 19:14:52,896 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 19:14:52,897 | INFO | ModelRepository | Loading ML models...
+2026-05-27 19:14:54,227 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 19:14:54,365 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 19:14:54,561 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 19:14:54,567 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 19:14:54,570 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 19:14:55,087 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [47756]
+INFO:     Waiting for application startup.
+2026-05-27 19:14:55,122 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\recommendations_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 19:45:28,580 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47756]
+2026-05-27 19:45:31,424 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 19:45:31,425 | INFO | ModelRepository | Loading ML models...
+2026-05-27 19:45:34,911 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 19:45:35,108 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 19:45:35,267 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 19:45:35,289 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 19:45:35,293 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 19:45:35,827 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [30208]
+INFO:     Waiting for application startup.
+2026-05-27 19:45:35,844 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\recommendations_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 20:02:04,585 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [30208]
+2026-05-27 20:02:07,198 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 20:02:07,199 | INFO | ModelRepository | Loading ML models...
+2026-05-27 20:02:09,107 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 20:02:09,612 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 20:02:09,949 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 20:02:09,955 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 20:02:09,961 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 20:02:10,701 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [64516]
+INFO:     Waiting for application startup.
+2026-05-27 20:02:10,734 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 20:22:13,098 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.002s
+2026-05-27 20:22:13,099 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:13,100 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:13,103 | INFO | StockFetcher | Fetching RELIANCE.NS
+2026-05-27 20:22:13,104 | INFO | StockFetcher | Fetching TCS.NS
+2026-05-27 20:22:13,104 | INFO | StockFetcher | Fetching INFY.NS
+2026-05-27 20:22:13,105 | INFO | StockFetcher | Fetching HDFCBANK.NS
+2026-05-27 20:22:13,106 | INFO | StockFetcher | Fetching ICICIBANK.NS
+2026-05-27 20:22:13,107 | INFO | StockFetcher | Fetching LT.NS
+2026-05-27 20:22:13,107 | INFO | StockFetcher | Fetching SBIN.NS
+2026-05-27 20:22:13,108 | INFO | StockFetcher | Fetching ITC.NS
+2026-05-27 20:22:13,109 | INFO | StockFetcher | Fetching HCLTECH.NS
+2026-05-27 20:22:13,109 | INFO | StockFetcher | Fetching AXISBANK.NS
+2026-05-27 20:22:14,102 | INFO | StockFetcher | Fetching KOTAKBANK.NS
+2026-05-27 20:22:14,104 | INFO | StockFetcher | Fetching ASIANPAINT.NS
+2026-05-27 20:22:14,108 | INFO | StockFetcher | Fetching MARUTI.NS
+2026-05-27 20:22:14,109 | INFO | StockFetcher | Fetching SUNPHARMA.NS
+2026-05-27 20:22:14,130 | INFO | StockFetcher | Fetching TITAN.NS
+2026-05-27 20:22:14,132 | INFO | StockFetcher | Fetching ULTRACEMCO.NS
+2026-05-27 20:22:14,141 | INFO | StockFetcher | Fetching BAJFINANCE.NS
+2026-05-27 20:22:14,151 | INFO | StockFetcher | Fetching WIPRO.NS
+2026-05-27 20:22:14,324 | INFO | StockFetcher | Fetching ONGC.NS
+2026-05-27 20:22:14,368 | INFO | StockFetcher | Fetching NTPC.NS
+2026-05-27 20:22:14,371 | INFO | StockFetcher | Fetching POWERGRID.NS
+2026-05-27 20:22:14,379 | INFO | StockFetcher | Fetching ADANIENT.NS
+2026-05-27 20:22:14,391 | INFO | StockFetcher | Fetching ADANIPORTS.NS
+2026-05-27 20:22:14,408 | INFO | StockFetcher | Fetching AAPL
+2026-05-27 20:22:14,448 | INFO | StockFetcher | Fetching TSLA
+2026-05-27 20:22:14,449 | INFO | StockFetcher | Fetching MSFT
+2026-05-27 20:22:14,450 | INFO | StockFetcher | Fetching GOOGL
+2026-05-27 20:22:14,662 | INFO | StockFetcher | Fetching AMZN
+2026-05-27 20:22:14,713 | INFO | StockFetcher | Fetching META
+2026-05-27 20:22:14,743 | INFO | StockFetcher | Fetching NVDA
+2026-05-27 20:22:14,759 | INFO | StockFetcher | Fetching BTC-USD
+2026-05-27 20:22:14,767 | INFO | StockFetcher | Fetching ETH-USD
+2026-05-27 20:22:15,257 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 2.163s
+2026-05-27 20:22:18,788 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:18,791 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.001s
+2026-05-27 20:22:18,807 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:18,824 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.037s
+2026-05-27 20:22:25,085 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.001s
+2026-05-27 20:22:25,085 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:25,107 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:25,121 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.038s
+2026-05-27 20:22:30,782 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:30,804 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:30,820 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.039s
+2026-05-27 20:22:30,831 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.001s
+2026-05-27 20:22:36,778 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:36,780 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:36,789 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.011s
+2026-05-27 20:22:36,795 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.001s
+2026-05-27 20:22:42,778 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:42,781 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:42,790 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.012s
+2026-05-27 20:22:42,795 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.001s
+2026-05-27 20:22:48,782 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:48,785 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:48,787 | INFO | StockFetcher | Fetching RELIANCE.NS
+2026-05-27 20:22:48,789 | INFO | StockFetcher | Fetching TCS.NS
+2026-05-27 20:22:48,790 | INFO | StockFetcher | Fetching INFY.NS
+2026-05-27 20:22:48,791 | INFO | StockFetcher | Fetching HDFCBANK.NS
+2026-05-27 20:22:48,793 | INFO | StockFetcher | Fetching ICICIBANK.NS
+2026-05-27 20:22:48,794 | INFO | StockFetcher | Fetching LT.NS
+2026-05-27 20:22:48,795 | INFO | StockFetcher | Fetching SBIN.NS
+2026-05-27 20:22:48,796 | INFO | StockFetcher | Fetching ITC.NS
+2026-05-27 20:22:48,798 | INFO | StockFetcher | Fetching HCLTECH.NS
+2026-05-27 20:22:48,800 | INFO | StockFetcher | Fetching AXISBANK.NS
+2026-05-27 20:22:49,087 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.000s
+2026-05-27 20:22:49,777 | INFO | StockFetcher | Fetching KOTAKBANK.NS
+2026-05-27 20:22:49,787 | INFO | StockFetcher | Fetching ASIANPAINT.NS
+2026-05-27 20:22:49,798 | INFO | StockFetcher | Fetching MARUTI.NS
+2026-05-27 20:22:49,807 | INFO | StockFetcher | Fetching SUNPHARMA.NS
+2026-05-27 20:22:49,820 | INFO | StockFetcher | Fetching TITAN.NS
+2026-05-27 20:22:49,830 | INFO | StockFetcher | Fetching ULTRACEMCO.NS
+2026-05-27 20:22:49,831 | INFO | StockFetcher | Fetching BAJFINANCE.NS
+2026-05-27 20:22:49,839 | INFO | StockFetcher | Fetching WIPRO.NS
+2026-05-27 20:22:49,847 | INFO | StockFetcher | Fetching ONGC.NS
+2026-05-27 20:22:50,183 | INFO | StockFetcher | Fetching NTPC.NS
+2026-05-27 20:22:50,196 | INFO | StockFetcher | Fetching POWERGRID.NS
+2026-05-27 20:22:50,206 | INFO | StockFetcher | Fetching ADANIENT.NS
+2026-05-27 20:22:50,215 | INFO | StockFetcher | Fetching ADANIPORTS.NS
+2026-05-27 20:22:50,224 | INFO | StockFetcher | Fetching AAPL
+2026-05-27 20:22:50,232 | INFO | StockFetcher | Fetching TSLA
+2026-05-27 20:22:50,239 | INFO | StockFetcher | Fetching MSFT
+2026-05-27 20:22:50,247 | INFO | StockFetcher | Fetching GOOGL
+2026-05-27 20:22:50,257 | INFO | StockFetcher | Fetching AMZN
+2026-05-27 20:22:50,579 | INFO | StockFetcher | Fetching META
+2026-05-27 20:22:50,616 | INFO | StockFetcher | Fetching NVDA
+2026-05-27 20:22:50,619 | INFO | StockFetcher | Fetching BTC-USD
+2026-05-27 20:22:50,619 | INFO | StockFetcher | Fetching ETH-USD
+2026-05-27 20:22:51,513 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 2.731s
+2026-05-27 20:22:54,785 | INFO | MarketRoutes | Market ticker requested
+2026-05-27 20:22:54,807 | INFO | RealtimeFetcher | Fetching ticker for 32 symbols
+2026-05-27 20:22:54,817 | INFO | RequestLogger | GET /market/ticker Status: 200 Time: 0.032s
+2026-05-27 20:22:54,823 | INFO | RequestLogger | GET /stock/ticker Status: 404 Time: 0.000s
+WARNING:  WatchFiles detected changes in 'backend\main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 20:56:39,612 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [64516]
+WARNING:  WatchFiles detected changes in 'backend\routes\goal_engine_routes.py', 'backend\main.py'. Reloading...
+2026-05-27 22:13:30,425 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:13:30,428 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:13:42,751 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:13:43,028 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:13:43,308 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:13:43,315 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:13:43,325 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:13:44,106 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [55784]
+INFO:     Waiting for application startup.
+2026-05-27 22:13:44,131 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 22:13:44,137 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 22:13:47,057 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:13:47,058 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:13:48,956 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:13:49,166 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:13:49,459 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:13:49,466 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:13:49,469 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:13:50,222 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [47168]
+INFO:     Waiting for application startup.
+2026-05-27 22:13:50,278 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\routes\trust_engine_routes.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 22:33:36,925 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [47168]
+WARNING:  WatchFiles detected changes in 'backend\main.py'. Reloading...
+2026-05-27 22:33:43,934 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:33:43,940 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:33:52,039 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:33:52,469 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:33:52,786 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:33:52,794 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:33:52,803 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:33:54,023 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [23492]
+INFO:     Waiting for application startup.
+2026-05-27 22:33:54,108 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 22:33:54,115 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 22:33:57,888 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:33:57,889 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:34:00,515 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:34:00,868 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:34:01,165 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:34:01,177 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:34:01,189 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:34:02,136 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [48988]
+INFO:     Waiting for application startup.
+2026-05-27 22:34:02,201 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\portfolio_risk_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 22:49:16,257 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [48988]
+WARNING:  WatchFiles detected changes in 'backend\routes\risk_routes.py'. Reloading...
+2026-05-27 22:49:18,866 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:49:18,867 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:49:21,537 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:49:21,681 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:49:21,820 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:49:21,828 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:49:21,831 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:49:22,282 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [54004]
+INFO:     Waiting for application startup.
+2026-05-27 22:49:22,312 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 22:49:22,316 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 22:49:24,648 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 22:49:24,649 | INFO | ModelRepository | Loading ML models...
+2026-05-27 22:49:25,815 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 22:49:25,865 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 22:49:25,906 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 22:49:25,908 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 22:49:25,909 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 22:49:26,098 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [61024]
+INFO:     Waiting for application startup.
+2026-05-27 22:49:26,110 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\portfolio_risk_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 23:05:28,412 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [61024]
+WARNING:  WatchFiles detected changes in 'backend\routes\risk_routes.py', 'backend\services\portfolio_risk_engine.py'. Reloading...
+2026-05-27 23:05:31,084 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 23:05:31,086 | INFO | ModelRepository | Loading ML models...
+2026-05-27 23:05:32,616 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 23:05:32,673 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 23:05:32,721 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 23:05:32,723 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 23:05:32,724 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 23:05:32,968 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [71516]
+INFO:     Waiting for application startup.
+2026-05-27 23:05:32,983 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+2026-05-27 23:05:32,985 | INFO | Main | TrustWealth AI Backend Shutdown
+ERROR:    Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+asyncio.exceptions.CancelledError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 123, in run
+    raise KeyboardInterrupt()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\starlette\routing.py", line 701, in lifespan
+    await receive()
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\site-packages\uvicorn\lifespan\on.py", line 137, in receive
+    return await self.receive_queue.get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ved Mehta\AppData\Local\Programs\Python\Python313\Lib\asyncio\queues.py", line 186, in get
+    await getter
+asyncio.exceptions.CancelledError
+
+2026-05-27 23:05:35,050 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 23:05:35,052 | INFO | ModelRepository | Loading ML models...
+2026-05-27 23:05:36,492 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 23:05:36,572 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 23:05:36,620 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 23:05:36,623 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 23:05:36,624 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 23:05:36,851 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [34824]
+INFO:     Waiting for application startup.
+2026-05-27 23:05:36,890 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\portfolio_risk_engine.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-05-27 23:07:48,799 | INFO | Main | TrustWealth AI Backend Shutdown
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34824]
+2026-05-27 23:07:50,773 | INFO | ModelRepository | ModelRepository initialized | models_dir=D:\trustwealth-ai\models
+2026-05-27 23:07:50,775 | INFO | ModelRepository | Loading ML models...
+2026-05-27 23:07:51,958 | INFO | ModelRepository | Loaded model: recommendation_model
+2026-05-27 23:07:52,014 | INFO | ModelRepository | Loaded model: sentiment_model
+2026-05-27 23:07:52,058 | INFO | ModelRepository | Loaded model: crash_model
+2026-05-27 23:07:52,061 | INFO | ModelRepository | Loaded model: scaler
+2026-05-27 23:07:52,062 | INFO | ModelRepository | All models loaded successfully
+2026-05-27 23:07:52,252 | INFO | SearchResolutionService | Loaded 154 company mappings
+INFO:     Started server process [20972]
+INFO:     Waiting for application startup.
+2026-05-27 23:07:52,266 | INFO | Main | TrustWealth AI Backend Started Successfully
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'backend\services\risk_engine.py'. Reloading...
