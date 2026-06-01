@@ -15,11 +15,9 @@ from backend.routes import (
     goal_routes,
     stress_routes,
     doctor_routes,
-    portfolio_routes,
     stock_routes
 )
 
-from backend.routes.auth_routes import router as auth_router
 from backend.routes.portfolio_upload_routes import router as portfolio_upload_router
 from backend.routes.market_routes import router as market_router
 from backend.routes.analytics_routes import router as analytics_router
@@ -27,6 +25,17 @@ from backend.routes.goal_engine_routes import router as goal_engine_router
 from backend.routes.trust_engine_routes import router as trust_engine_router
 from backend.routes.assistant import router as assistant_router
 from backend.routes.risk import router as risk_router
+
+# Supabase-backed routes
+from backend.routes.supabase_auth_routes import router as supabase_auth_router
+from backend.routes.supabase_portfolio_routes import router as supabase_portfolio_router
+from backend.routes.profile_routes import router as profile_router
+from backend.routes.holdings_routes import router as holdings_router
+from backend.routes.goals_routes import router as goals_router
+from backend.routes.watchlist_routes import router as watchlist_router
+from backend.routes.settings_routes import router as settings_router
+from backend.routes.conversations_routes import router as conversations_router
+from backend.routes.goal_intelligence_routes import router as goal_intelligence_router
 
 
 # =====================================================
@@ -115,9 +124,6 @@ app.add_exception_handler(
 # ROUTERS REGISTRATION
 # =====================================================
 
-# Auth
-app.include_router(auth_router)
-
 # Core routes
 app.include_router(sentiment_routes.router)
 app.include_router(risk_router)
@@ -127,12 +133,11 @@ app.include_router(crash_routes.router)
 app.include_router(goal_routes.router)
 app.include_router(stress_routes.router)
 app.include_router(doctor_routes.router)
-app.include_router(portfolio_routes.router)
 
 # Stock routes (prefix already defined in router)
 app.include_router(stock_routes.router)
 
-# Portfolio upload routes
+# Portfolio upload routes (Supabase-backed, handles /portfolio/*)
 app.include_router(portfolio_upload_router)
 
 # Market routes
@@ -162,6 +167,40 @@ app.include_router(assistant_router)
 from backend.routes.market_intelligence_routes import router as market_intel_router
 app.include_router(market_intel_router)
 
+# Supabase Auth
+app.include_router(supabase_auth_router)
+
+# Profile management
+app.include_router(profile_router)
+
+# Portfolio (Supabase-backed)
+app.include_router(supabase_portfolio_router)
+
+# Holdings CRUD
+app.include_router(holdings_router)
+
+# Goals CRUD
+app.include_router(goals_router)
+
+# Watchlist CRUD
+app.include_router(watchlist_router)
+
+# Settings CRUD
+app.include_router(settings_router)
+
+# AI Conversations CRUD
+app.include_router(conversations_router)
+
+# Portfolio Stock routes
+from backend.routes.portfolio_stock_routes import router as portfolio_stock_router
+app.include_router(portfolio_stock_router)
+
+# Chart Explanation routes
+from backend.routes.explain_routes import router as explain_router
+app.include_router(explain_router)
+
+# Goal Intelligence routes
+app.include_router(goal_intelligence_router)
 
 # =====================================================
 # ROOT
@@ -197,6 +236,11 @@ def health_check():
 
 @app.on_event("startup")
 def startup_event():
+    from backend.services.supabase_service import supabase_service
+    if supabase_service.is_available:
+        logger.info("Supabase connection established")
+    else:
+        logger.warning("Supabase not configured — falling back to SQLite/local storage")
 
     logger.info("TrustWealth AI Backend Started Successfully")
 

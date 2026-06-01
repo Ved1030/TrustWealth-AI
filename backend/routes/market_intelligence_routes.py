@@ -66,87 +66,115 @@ def _set_cache(key: str, data, ttl: int = CACHE_TTL):
     _cache[key] = {"data": data, "ts": time.time()}
 
 
-def _fetch_yticker(symbol: str):
-    try:
-        ticker = yf.Ticker(symbol)
-        fast = ticker.fast_info
-        price = None
-        for k in ("lastPrice", "regularMarketPrice"):
-            try:
-                v = fast.get(k) if hasattr(fast, "get") else getattr(fast, k, None)
-                if v is not None:
-                    fv = float(v)
-                    if fv > 0 and not math.isnan(fv) and not math.isinf(fv):
-                        price = fv
-                        break
-            except:
-                continue
-        prev_close = None
-        for k in ("regularMarketPreviousClose", "previousClose"):
-            try:
-                v = fast.get(k) if hasattr(fast, "get") else getattr(fast, k, None)
-                if v is not None:
-                    fv = float(v)
-                    if fv > 0 and not math.isnan(fv) and not math.isinf(fv):
-                        prev_close = fv
-                        break
-            except:
-                continue
-        if price is None:
-            df = ticker.history(period="1d", interval="1m")
-            if df is not None and not df.empty:
-                for c in ("Close", "close", "Adj Close"):
-                    if c in df.columns:
-                        price = float(df[c].iloc[-1])
-                        first = float(df[c].iloc[0])
-                        prev_close = first if first > 0 else None
-                        break
-        if price is None:
-            df = ticker.history(period="2d")
-            if df is not None and not df.empty:
-                for c in ("Close", "close", "Adj Close"):
-                    if c in df.columns:
-                        price = float(df[c].iloc[-1])
-                        if len(df) >= 2:
-                            prev_close = float(df[c].iloc[-2])
-                        break
-        if price is None or price <= 0:
+def _fetch_yticker(symbol: str, timeout_sec: int = 8):
+    import concurrent.futures
+    def _do_fetch():
+        try:
+            ticker = yf.Ticker(symbol)
+            fast = ticker.fast_info
+            price = None
+            for k in ("lastPrice", "regularMarketPrice"):
+                try:
+                    v = fast.get(k) if hasattr(fast, "get") else getattr(fast, k, None)
+                    if v is not None:
+                        fv = float(v)
+                        if fv > 0 and not math.isnan(fv) and not math.isinf(fv):
+                            price = fv
+                            break
+                except:
+                    continue
+            prev_close = None
+            for k in ("regularMarketPreviousClose", "previousClose"):
+                try:
+                    v = fast.get(k) if hasattr(fast, "get") else getattr(fast, k, None)
+                    if v is not None:
+                        fv = float(v)
+                        if fv > 0 and not math.isnan(fv) and not math.isinf(fv):
+                            prev_close = fv
+                            break
+                except:
+                    continue
+            if price is None:
+                df = ticker.history(period="1d", interval="1m")
+                if df is not None and not df.empty:
+                    for c in ("Close", "close", "Adj Close"):
+                        if c in df.columns:
+                            price = float(df[c].iloc[-1])
+                            first = float(df[c].iloc[0])
+                            prev_close = first if first > 0 else None
+                            break
+            if price is None:
+                df = ticker.history(period="2d")
+                if df is not None and not df.empty:
+                    for c in ("Close", "close", "Adj Close"):
+                        if c in df.columns:
+                            price = float(df[c].iloc[-1])
+                            if len(df) >= 2:
+                                prev_close = float(df[c].iloc[-2])
+                            break
+            if price is None or price <= 0:
+                return None
+            if prev_close is None or prev_close <= 0:
+                prev_close = price
+            change = round(price - prev_close, 2)
+            change_pct = round((change / prev_close * 100) if prev_close != 0 else 0, 2)
+            return {"price": round(price, 2), "change": change, "change_percent": change_pct}
+        except:
             return None
-        if prev_close is None or prev_close <= 0:
-            prev_close = price
-        change = round(price - prev_close, 2)
-        change_pct = round((change / prev_close * 100) if prev_close != 0 else 0, 2)
-        return {"price": round(price, 2), "change": change, "change_percent": change_pct}
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
+    try:
+        future = pool.submit(_do_fetch)
+        return future.result(timeout=timeout_sec)
+    except concurrent.futures.TimeoutError:
+        return None
     except:
         return None
+    finally:
+        pool.shutdown(wait=False)
+
+
+def _fetch_with_timeout(fn, timeout_sec=8):
+    import concurrent.futures
+    pool = concurrent.futures.ThreadPoolExecutor(max_workers=1)
+    try:
+        future = pool.submit(fn)
+        return future.result(timeout=timeout_sec)
+    except:
+        return None
+    finally:
+        pool.shutdown(wait=False)
 
 
 def _fetch_intraday(symbol: str, points: int = 39):
-    try:
-        ticker = yf.Ticker(symbol)
-        df = ticker.history(period="1d", interval="5m")
-        if df is not None and not df.empty:
-            for c in ("Close", "close", "Adj Close"):
-                if c in df.columns:
-                    data = df[c].tail(points).tolist()
-                    return [round(v, 2) for v in data if not math.isnan(v) and not math.isinf(v)]
-    except:
-        pass
-    return None
+    def _do():
+        try:
+            ticker = yf.Ticker(symbol)
+            df = ticker.history(period="1d", interval="5m")
+            if df is not None and not df.empty:
+                for c in ("Close", "close", "Adj Close"):
+                    if c in df.columns:
+                        data = df[c].tail(points).tolist()
+                        return [round(v, 2) for v in data if not math.isnan(v) and not math.isinf(v)]
+        except:
+            pass
+        return None
+    return _fetch_with_timeout(_do, 8)
 
 
 def _fetch_history(symbol: str, period: str = "1mo", interval: str = "1d"):
-    try:
-        ticker = yf.Ticker(symbol)
-        df = ticker.history(period=period, interval=interval)
-        if df is not None and not df.empty:
-            for c in ("Close", "close", "Adj Close"):
-                if c in df.columns:
-                    data = df[c].tolist()
-                    return [round(v, 2) for v in data if not math.isnan(v) and not math.isinf(v)]
-    except:
-        pass
-    return None
+    def _do():
+        try:
+            ticker = yf.Ticker(symbol)
+            df = ticker.history(period=period, interval=interval)
+            if df is not None and not df.empty:
+                for c in ("Close", "close", "Adj Close"):
+                    if c in df.columns:
+                        data = df[c].tolist()
+                        return [round(v, 2) for v in data if not math.isnan(v) and not math.isinf(v)]
+        except:
+            pass
+        return None
+    return _fetch_with_timeout(_do, 8)
 
 
 def _generate_sector_data():
