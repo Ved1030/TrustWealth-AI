@@ -1,0 +1,343 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-elevated: var(--elevated);
+  --color-deep: var(--deep);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-success: var(--success);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-hover: var(--sidebar-hover);
+  --color-navbar: var(--navbar);
+  --color-cyan: var(--cyan);
+  --color-emerald: var(--emerald);
+  --color-red: var(--red);
+  --color-amber: var(--amber);
+  --color-purple: var(--purple);
+  --color-pink: var(--pink);
+
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+
+  --animate-shimmer: shimmer 2s infinite linear;
+  --animate-ticker: ticker-scroll 30s linear infinite;
+  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
+  --animate-slide-up: slide-up 0.4s ease-out forwards;
+  --animate-scale-in: scale-in 0.3s ease-out forwards;
+  --animate-cursor: typing-cursor 0.8s step-end infinite;
+  --animate-border-pulse: border-pulse 2s ease-in-out infinite;
+  --animate-ai-think: ai-think 1.5s ease-in-out infinite;
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-ping-slow: ping-slow 3s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+:root {
+  --background: #050816;
+  --foreground: #F8FAFC;
+  --card: #0B1120;
+  --card-foreground: #F8FAFC;
+  --elevated: #0B1120;
+  --deep: #050816;
+  --primary: #00E5FF;
+  --primary-foreground: #050816;
+  --secondary: #1E293B;
+  --accent: #00E5FF;
+  --accent-foreground: #050816;
+  --muted: #475569;
+  --muted-foreground: #64748B;
+  --border: #1E293B;
+  --danger: #FF4D4D;
+  --warning: #FFC857;
+  --success: #00FF9C;
+  --sidebar: #050816;
+  --sidebar-hover: rgba(0, 229, 255, 0.05);
+  --navbar: #050816;
+  --cyan: #00E5FF;
+  --emerald: #00FF9C;
+  --red: #FF4D4D;
+  --amber: #FFC857;
+  --purple: #818CF8;
+  --pink: #F472B6;
+  --glow-primary: 0 0 20px rgba(0, 229, 255, 0.15);
+  --glow-success: 0 0 20px rgba(0, 255, 156, 0.15);
+  --glow-danger: 0 0 20px rgba(255, 77, 77, 0.15);
+  --glow-warning: 0 0 20px rgba(255, 200, 87, 0.15);
+  --glow-sm: 0 0 8px rgba(0, 229, 255, 0.08);
+  --shadow-card: 0 0 30px rgba(0, 229, 255, 0.03);
+
+  /* =====================================================
+     LAYOUT DESIGN SYSTEM — Single source of truth
+     ===================================================== */
+  --layout-max-width: 100%;
+  --layout-padding-x: 24px;
+  --layout-padding-y: 20px;
+  --layout-section-gap: 24px;
+  --layout-card-gap: 16px;
+  --layout-inner-padding: 20px;
+
+  /* Card height standards */
+  --card-height-summary: 140px;
+  --card-height-insight: 180px;
+  --card-height-analytics: 320px;
+  --card-height-chart: 350px;
+  --card-height-metric: 140px;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --layout-padding-x: 12px;
+    --layout-padding-y: 12px;
+    --layout-card-gap: 12px;
+    --layout-section-gap: 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  :root {
+    --layout-padding-x: 20px;
+    --layout-card-gap: 14px;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  main {
+    contain: layout style paint;
+    content-visibility: auto;
+  }
+
+  aside {
+    contain: layout style;
+  }
+
+  header {
+    contain: layout style;
+  }
+
+  [class*="animate-ticker"] {
+    will-change: transform;
+  }
+
+  /* =====================================================
+     Scrollbar styles
+     ===================================================== */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--secondary);
+  }
+
+  /* =====================================================
+     Border color base
+     ===================================================== */
+  * {
+    border-color: var(--border);
+  }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scale-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes typing-cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes border-pulse {
+  0%, 100% { border-color: rgba(0, 229, 255, 0.2); }
+  50% { border-color: rgba(0, 229, 255, 0.5); }
+}
+@keyframes ai-think {
+  0% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.05); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 0.3; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+@keyframes ping-slow {
+  0% { transform: scale(1); opacity: 0.3; }
+  50% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+@utility no-scrollbar {
+  &::-webkit-scrollbar { display: none; }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@utility bg-grid {
+  background-image:
+    linear-gradient(rgba(30, 41, 59, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(30, 41, 59, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@utility bg-glow-cyan {
+  background: radial-gradient(ellipse at 50% 0%, rgba(0, 229, 255, 0.08) 0%, transparent 70%);
+}
+
+@utility bg-glow-emerald {
+  background: radial-gradient(ellipse at 50% 0%, rgba(0, 255, 156, 0.08) 0%, transparent 70%);
+}
+
+@utility glass {
+  background-color: color-mix(in srgb, var(--card) 40%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+@utility glass-strong {
+  background-color: color-mix(in srgb, var(--card) 60%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* =====================================================
+   Layout utilities
+   ===================================================== */
+
+/* =====================================================
+   Layout utilities — Single source of truth
+   ===================================================== */
+
+@utility page-container {
+  max-width: var(--layout-max-width);
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--layout-padding-x);
+  padding-right: var(--layout-padding-x);
+  padding-top: var(--layout-padding-y);
+  padding-bottom: var(--layout-padding-y);
+}
+
+@utility card-fill {
+  @apply flex flex-col;
+  & > * {
+    @apply flex-1;
+  }
+}
+
+/* Grid utilities */
+@utility grid-kpi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--layout-card-gap);
+}
+
+@utility grid-charts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--layout-card-gap);
+}
+
+@utility grid-analytics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--layout-card-gap);
+}
+
+@utility grid-fit {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--layout-card-gap);
+}
+
+@utility card-insight {
+  min-height: var(--card-height-insight);
+}
+
+@utility card-analytics {
+  min-height: var(--card-height-analytics);
+}
+
+@utility card-chart {
+  min-height: var(--card-height-chart);
+}
+
+@utility card-metric {
+  min-height: var(--card-height-metric);
+}
+
+/* Consistent inner padding for cards */
+@utility card-inner {
+  padding: var(--layout-inner-padding);
+}
+
+/* Responsive grid helpers */
+@utility grid-1920 {
+  grid-template-columns: repeat(4, 1fr);
+}
+@utility grid-1440 {
+  grid-template-columns: repeat(4, 1fr);
+}
+@utility grid-1200 {
+  grid-template-columns: repeat(3, 1fr);
+}
+@utility grid-992 {
+  grid-template-columns: repeat(2, 1fr);
+}
+@utility grid-768 {
+  grid-template-columns: 1fr;
+}

@@ -1,0 +1,15 @@
+.next/dev/types/validator.ts(51,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/doctor/page.tsx' is not a module.
+.next/dev/types/validator.ts(69,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/goal/page.tsx' is not a module.
+.next/dev/types/validator.ts(132,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/stock/page.tsx' is not a module.
+.next/dev/types/validator.ts(150,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/stress/page.tsx' is not a module.
+.next/types/validator.ts(42,39): error TS2307: Cannot find module '../../app/(protected)/dashboard/page.js' or its corresponding type declarations.
+.next/types/validator.ts(51,39): error TS2307: Cannot find module '../../app/(protected)/doctor/page.js' or its corresponding type declarations.
+.next/types/validator.ts(60,39): error TS2307: Cannot find module '../../app/(protected)/goal/page.js' or its corresponding type declarations.
+.next/types/validator.ts(69,39): error TS2307: Cannot find module '../../app/(protected)/portfolio/page.js' or its corresponding type declarations.
+.next/types/validator.ts(78,39): error TS2307: Cannot find module '../../app/(protected)/stress/page.js' or its corresponding type declarations.
+.next/types/validator.ts(96,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/doctor/page.tsx' is not a module.
+.next/types/validator.ts(105,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/goal/page.tsx' is not a module.
+.next/types/validator.ts(150,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/stock/page.tsx' is not a module.
+.next/types/validator.ts(159,39): error TS2306: File 'D:/trustwealth-ai/frontend-next/app/stress/page.tsx' is not a module.
+.next/types/validator.ts(174,39): error TS2307: Cannot find module '../../app/(protected)/layout.js' or its corresponding type declarations.
+components/dashboard/page.tsx(5,8): error TS2613: Module '"D:/trustwealth-ai/frontend-next/components/ui/MarketTicker"' has no default export. Did you mean to use 'import { MarketTicker } from "D:/trustwealth-ai/frontend-next/components/ui/MarketTicker"' instead?
